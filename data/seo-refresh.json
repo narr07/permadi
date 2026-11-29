@@ -257,9 +257,9 @@
 				"seen": "2026-11-23"
 			},
 			"traefik vs sqlite": {
-				"position": 10.1,
-				"impressions": 39,
-				"seen": "2026-11-26"
+				"position": 10.2,
+				"impressions": 45,
+				"seen": "2026-11-29"
 			},
 			"sqlite vs nomad": {
 				"position": 8,
@@ -280,19 +280,24 @@
 				"position": 8.7,
 				"impressions": 3,
 				"seen": "2026-11-23"
+			},
+			"sqlite vs haproxy": {
+				"position": 5.1,
+				"impressions": 19,
+				"seen": "2026-11-29"
 			}
 		},
-		"updated": "2026-11-26"
+		"updated": "2026-11-29"
 	},
 	"https://permadi.dev/blog/nuxt-content-and-technical-seo": {
 		"queries": {
 			"nuxt js for seo": {
 				"position": 38,
 				"impressions": 5,
-				"seen": "2026-11-26"
+				"seen": "2026-11-29"
 			}
 		},
-		"updated": "2026-11-26"
+		"updated": "2026-11-29"
 	},
 	"https://permadi.dev/blog/introduction-to-nuxt-js-vue-framework-ssr-ssg": {
 		"queries": {
@@ -309,10 +314,10 @@
 			"what is nuxt": {
 				"position": 8.2,
 				"impressions": 5,
-				"seen": "2026-11-26"
+				"seen": "2026-11-29"
 			}
 		},
-		"updated": "2026-11-26"
+		"updated": "2026-11-29"
 	},
 	"https://permadi.dev/id/blog/macam-macam-model-pembelajaran-inovatif": {
 		"queries": {
@@ -332,9 +337,9 @@
 	"https://permadi.dev/blog/vite-js-modern-frontend-guide": {
 		"queries": {
 			"vite js": {
-				"position": 9,
-				"impressions": 22,
-				"seen": "2026-11-26"
+				"position": 8.8,
+				"impressions": 63,
+				"seen": "2026-11-29"
 			},
 			"vitejs": {
 				"position": 11.8,
@@ -347,7 +352,7 @@
 				"seen": "2026-11-23"
 			}
 		},
-		"updated": "2026-11-26"
+		"updated": "2026-11-29"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
