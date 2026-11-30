@@ -75,82 +75,94 @@
 		}
 	},
 	"2026-11": {
-		"usd": 18.6972,
-		"runs": 30,
+		"usd": 19.347,
+		"runs": 31,
 		"providers": {
 			"aistudio": 0.2,
-			"vertex": 18.4971
+			"vertex": 19.1469
 		},
 		"last": {
-			"label": "refresh:auto",
-			"date": "2026-11-30T09:45:25.967Z",
-			"usd": 0.6925,
+			"label": "auto",
+			"date": "2026-11-30T14:05:59.437Z",
+			"usd": 0.6498,
 			"calls": [
+				{
+					"stage": "topic-pick",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0121
+				},
+				{
+					"stage": "gkp-pick",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0051
+				},
 				{
 					"stage": "book-query",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0031
+					"usd": 0.0035
 				},
 				{
 					"stage": "research",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0161
+					"usd": 0.0158
 				},
 				{
 					"stage": "draft-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.0792
+					"usd": 0.056
 				},
 				{
 					"stage": "edit-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.0731
+					"usd": 0.0585
 				},
 				{
 					"stage": "humanize-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.074
+					"usd": 0.0593
 				},
 				{
 					"stage": "english",
 					"model": "gemini-3.1-pro-preview",
 					"provider": "vertex",
-					"usd": 0.1517
+					"usd": 0.1398
 				},
 				{
 					"stage": "metadata",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0139
+					"usd": 0.0166
 				},
 				{
 					"stage": "cover-1",
 					"model": "gemini-3-pro-image",
 					"provider": "vertex",
-					"usd": 0.1386
+					"usd": 0.1395
 				},
 				{
 					"stage": "cover-review",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0019
+					"usd": 0.0018
 				},
 				{
 					"stage": "cover-1",
 					"model": "gemini-3-pro-image",
 					"provider": "vertex",
-					"usd": 0.1387
+					"usd": 0.1402
 				},
 				{
 					"stage": "cover-review",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0022
+					"usd": 0.0016
 				}
 			]
 		}

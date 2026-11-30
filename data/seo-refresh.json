@@ -24,12 +24,12 @@
 			"accelerated learning techniques examples": {
 				"position": 19.3,
 				"impressions": 4,
-				"seen": "2026-11-27"
+				"seen": "2026-11-30"
 			},
 			"accelerated learning method": {
 				"position": 24,
 				"impressions": 3,
-				"seen": "2026-11-27"
+				"seen": "2026-11-30"
 			},
 			"accelerated learning methods": {
 				"position": 26.5,
@@ -37,17 +37,17 @@
 				"seen": "2026-10-25"
 			},
 			"accelerated learning techniques": {
-				"position": 31.4,
-				"impressions": 13,
-				"seen": "2026-11-27"
+				"position": 29.4,
+				"impressions": 16,
+				"seen": "2026-11-30"
 			},
 			"accelerated learning": {
 				"position": 37,
 				"impressions": 4,
-				"seen": "2026-11-27"
+				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-11-27"
+		"updated": "2026-11-30"
 	},
 	"https://permadi.dev/blog/accelerated-learning-cara-belajar-cepat": {
 		"queries": {
@@ -479,10 +479,10 @@
 			"sintaksnya": {
 				"position": 9,
 				"impressions": 4,
-				"seen": "2026-11-27"
+				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-11-27"
+		"updated": "2026-11-30"
 	},
 	"https://permadi.dev/blog/vite-js-modern-frontend-guide": {
 		"queries": {
@@ -514,9 +514,14 @@
 			"discovery learning vs inquiry based learning": {
 				"position": 29.8,
 				"impressions": 4,
-				"seen": "2026-11-27"
+				"seen": "2026-11-30"
+			},
+			"steps in discovery learning": {
+				"position": 25,
+				"impressions": 4,
+				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-11-27"
+		"updated": "2026-11-30"
 	}
 }
