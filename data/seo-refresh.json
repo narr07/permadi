@@ -122,67 +122,217 @@
 	"https://permadi.dev/blog/primary-secondary-tertiary-color-wheel": {
 		"queries": {
 			"secondary color wheel": {
-				"position": 17.8,
-				"impressions": 71,
-				"seen": "2026-11-22"
+				"position": 19.1,
+				"impressions": 89,
+				"seen": "2026-11-30"
 			},
 			"color wheel primary secondary tertiary": {
-				"position": 17.5,
-				"impressions": 92,
-				"seen": "2026-11-25"
+				"position": 17.9,
+				"impressions": 112,
+				"seen": "2026-11-30"
 			},
 			"primary secondary and tertiary colour wheel": {
-				"position": 18.6,
-				"impressions": 13,
-				"seen": "2026-11-04"
+				"position": 20.1,
+				"impressions": 48,
+				"seen": "2026-11-30"
 			},
 			"tertiary color wheel": {
-				"position": 17,
-				"impressions": 103,
-				"seen": "2026-11-28"
+				"position": 16.8,
+				"impressions": 107,
+				"seen": "2026-11-30"
 			},
 			"secondary colour wheel": {
-				"position": 25.4,
-				"impressions": 9,
-				"seen": "2026-11-04"
+				"position": 21.6,
+				"impressions": 51,
+				"seen": "2026-11-30"
 			},
 			"colour wheel tertiary": {
-				"position": 26,
-				"impressions": 13,
-				"seen": "2026-11-04"
+				"position": 19.6,
+				"impressions": 35,
+				"seen": "2026-11-30"
 			},
 			"which of the following color pairs create a tertiary color?": {
-				"position": 10,
-				"impressions": 2,
-				"seen": "2026-11-04"
+				"position": 9.7,
+				"impressions": 3,
+				"seen": "2026-11-30"
 			},
 			"color wheel labeled primary secondary tertiary": {
 				"position": 10.3,
 				"impressions": 3,
-				"seen": "2026-11-04"
+				"seen": "2026-11-30"
 			},
 			"colour wheel primary secondary tertiary": {
-				"position": 15,
-				"impressions": 2,
-				"seen": "2026-11-04"
+				"position": 19.3,
+				"impressions": 3,
+				"seen": "2026-11-30"
 			},
 			"colour wheel with primary secondary and tertiary colours": {
-				"position": 21,
-				"impressions": 2,
-				"seen": "2026-11-04"
+				"position": 25,
+				"impressions": 5,
+				"seen": "2026-11-30"
 			},
 			"primary secondary and tertiary colours": {
 				"position": 26,
 				"impressions": 3,
-				"seen": "2026-11-04"
+				"seen": "2026-11-30"
 			},
 			"tertiary colours colour wheel": {
-				"position": 26.3,
+				"position": 11,
+				"impressions": 38,
+				"seen": "2026-11-30"
+			},
+			"primary secondary tertiary colors": {
+				"position": 14.5,
+				"impressions": 16,
+				"seen": "2026-11-30"
+			},
+			"color wheel with primary secondary and tertiary colors": {
+				"position": 15.9,
+				"impressions": 9,
+				"seen": "2026-11-30"
+			},
+			"primary secondary tertiary colours": {
+				"position": 10.6,
+				"impressions": 9,
+				"seen": "2026-11-30"
+			},
+			"color wheel tertiary colors": {
+				"position": 14,
+				"impressions": 8,
+				"seen": "2026-11-30"
+			},
+			"color wheel primary secondary and tertiary color examples": {
+				"position": 10.6,
+				"impressions": 7,
+				"seen": "2026-11-30"
+			},
+			"secondary and primary colour wheel": {
+				"position": 18,
+				"impressions": 7,
+				"seen": "2026-11-30"
+			},
+			"tertiary tertiary color wheel": {
+				"position": 6,
+				"impressions": 7,
+				"seen": "2026-11-30"
+			},
+			"colour wheel primary secondary and tertiary": {
+				"position": 12.5,
+				"impressions": 6,
+				"seen": "2026-11-30"
+			},
+			"color wheel primary secondary and tertiary": {
+				"position": 12.2,
+				"impressions": 5,
+				"seen": "2026-11-30"
+			},
+			"secondary colors on a color wheel": {
+				"position": 23.4,
+				"impressions": 5,
+				"seen": "2026-11-30"
+			},
+			"color wheel secondary colors": {
+				"position": 9.5,
+				"impressions": 4,
+				"seen": "2026-11-30"
+			},
+			"color wheel with primary and secondary colors and tertiary": {
+				"position": 12.8,
+				"impressions": 4,
+				"seen": "2026-11-30"
+			},
+			"primary secondary and tertiary color wheel": {
+				"position": 17.3,
+				"impressions": 4,
+				"seen": "2026-11-30"
+			},
+			"tertiary colours wheel": {
+				"position": 8,
+				"impressions": 4,
+				"seen": "2026-11-30"
+			},
+			"color wheel primary secondary tertiary colors": {
+				"position": 22.3,
 				"impressions": 3,
-				"seen": "2026-11-04"
+				"seen": "2026-11-30"
+			},
+			"primary secondary and tertiary colors definition": {
+				"position": 10.7,
+				"impressions": 3,
+				"seen": "2026-11-30"
+			},
+			"secondary colors wheel": {
+				"position": 16.3,
+				"impressions": 3,
+				"seen": "2026-11-30"
+			},
+			"tertiary colour wheel": {
+				"position": 14,
+				"impressions": 3,
+				"seen": "2026-11-30"
+			},
+			"what are 6 tertiary colors? define secondary colors": {
+				"position": 5.7,
+				"impressions": 3,
+				"seen": "2026-11-30"
+			},
+			"color primary secondary tertiary": {
+				"position": 23.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"color wheel primary secondary and tertiary colors": {
+				"position": 18,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"color wheel secondary": {
+				"position": 12,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"color wheel secondary tertiary": {
+				"position": 13.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"colour wheel primary secondary": {
+				"position": 12.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"colour wheel tertiary colours": {
+				"position": 16,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"colour wheel with primary secondary and tertiary": {
+				"position": 18,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"colour wheel with tertiary colours": {
+				"position": 16.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"primary secondary tertiary colour wheel": {
+				"position": 15.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"what are primary, secondary, and tertiary colors?": {
+				"position": 5.5,
+				"impressions": 2,
+				"seen": "2026-11-30"
+			},
+			"what comes after secondary colors": {
+				"position": 9,
+				"impressions": 2,
+				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-11-28"
+		"updated": "2026-11-30"
 	},
 	"http://permadi.dev/blog/kinesthetic-learning-methods": {
 		"queries": {
