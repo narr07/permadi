@@ -166,5 +166,98 @@
 				}
 			]
 		}
+	},
+	"2026-12": {
+		"usd": 0.8967,
+		"runs": 1,
+		"providers": {
+			"aistudio": 0,
+			"vertex": 0.8967
+		},
+		"last": {
+			"label": "auto",
+			"date": "2026-12-01T21:37:02.547Z",
+			"usd": 0.8967,
+			"calls": [
+				{
+					"stage": "topic-pick",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0106
+				},
+				{
+					"stage": "gkp-pick",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0085
+				},
+				{
+					"stage": "book-query",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0033
+				},
+				{
+					"stage": "research",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0286
+				},
+				{
+					"stage": "draft-id",
+					"model": "gemini-4-argon",
+					"provider": "vertex",
+					"usd": 0.1242
+				},
+				{
+					"stage": "edit-id",
+					"model": "gemini-4-argon",
+					"provider": "vertex",
+					"usd": 0.1295
+				},
+				{
+					"stage": "humanize-id",
+					"model": "gemini-4-argon",
+					"provider": "vertex",
+					"usd": 0.1301
+				},
+				{
+					"stage": "english",
+					"model": "gemini-3.1-pro-preview",
+					"provider": "vertex",
+					"usd": 0.1661
+				},
+				{
+					"stage": "metadata",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0123
+				},
+				{
+					"stage": "cover-1",
+					"model": "gemini-3-pro-image",
+					"provider": "vertex",
+					"usd": 0.1391
+				},
+				{
+					"stage": "cover-review",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.0018
+				},
+				{
+					"stage": "cover-1",
+					"model": "gemini-3-pro-image",
+					"provider": "vertex",
+					"usd": 0.1406
+				},
+				{
+					"stage": "cover-review",
+					"model": "gemini-3.8-flash",
+					"provider": "vertex",
+					"usd": 0.002
+				}
+			]
+		}
 	}
 }
