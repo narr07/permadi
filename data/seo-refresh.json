@@ -414,12 +414,12 @@
 			"traefik vs sqlite": {
 				"position": 10.1,
 				"impressions": 48,
-				"seen": "2026-12-03"
+				"seen": "2026-12-06"
 			},
 			"sqlite vs nomad": {
-				"position": 8,
-				"impressions": 9,
-				"seen": "2026-11-23"
+				"position": 7.6,
+				"impressions": 11,
+				"seen": "2026-12-06"
 			},
 			"sqlite vs traefik": {
 				"position": 9.5,
@@ -439,20 +439,20 @@
 			"sqlite vs haproxy": {
 				"position": 5.1,
 				"impressions": 19,
-				"seen": "2026-12-03"
+				"seen": "2026-12-06"
 			}
 		},
-		"updated": "2026-12-03"
+		"updated": "2026-12-06"
 	},
 	"https://permadi.dev/blog/nuxt-content-and-technical-seo": {
 		"queries": {
 			"nuxt js for seo": {
 				"position": 38,
 				"impressions": 5,
-				"seen": "2026-12-03"
+				"seen": "2026-12-06"
 			}
 		},
-		"updated": "2026-12-03"
+		"updated": "2026-12-06"
 	},
 	"https://permadi.dev/blog/introduction-to-nuxt-js-vue-framework-ssr-ssg": {
 		"queries": {
@@ -492,9 +492,9 @@
 	"https://permadi.dev/blog/vite-js-modern-frontend-guide": {
 		"queries": {
 			"vite js": {
-				"position": 9.1,
-				"impressions": 119,
-				"seen": "2026-12-03"
+				"position": 8.8,
+				"impressions": 152,
+				"seen": "2026-12-06"
 			},
 			"vitejs": {
 				"position": 11.8,
@@ -505,9 +505,14 @@
 				"position": 10.8,
 				"impressions": 4,
 				"seen": "2026-11-23"
+			},
+			"how to use vite": {
+				"position": 9.1,
+				"impressions": 12,
+				"seen": "2026-12-06"
 			}
 		},
-		"updated": "2026-12-03"
+		"updated": "2026-12-06"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
