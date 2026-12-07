@@ -97,14 +97,14 @@
 	"https://permadi.dev/id/blog/apa-itu-swiss-style-design": {
 		"queries": {
 			"style swiss": {
-				"position": 9.5,
-				"impressions": 2,
-				"seen": "2026-11-07"
+				"position": 8.5,
+				"impressions": 4,
+				"seen": "2026-12-07"
 			},
 			"swiss style design": {
 				"position": 10.3,
-				"impressions": 64,
-				"seen": "2026-12-05"
+				"impressions": 72,
+				"seen": "2026-12-07"
 			},
 			"swiss style": {
 				"position": 7.7,
@@ -114,15 +114,50 @@
 			"swiss design": {
 				"position": 8.9,
 				"impressions": 69,
-				"seen": "2026-12-05"
+				"seen": "2026-12-07"
 			},
 			"swiss design style": {
-				"position": 9.5,
-				"impressions": 12,
-				"seen": "2026-12-01"
+				"position": 13.1,
+				"impressions": 24,
+				"seen": "2026-12-07"
+			},
+			"gaya swiss": {
+				"position": 8.7,
+				"impressions": 3,
+				"seen": "2026-12-07"
+			},
+			"style swiss design": {
+				"position": 6,
+				"impressions": 2,
+				"seen": "2026-12-07"
+			},
+			"swis style": {
+				"position": 7,
+				"impressions": 2,
+				"seen": "2026-12-07"
+			},
+			"swiss / international typographic style": {
+				"position": 10,
+				"impressions": 2,
+				"seen": "2026-12-07"
+			},
+			"swiss design system": {
+				"position": 10,
+				"impressions": 2,
+				"seen": "2026-12-07"
+			},
+			"swiss desing": {
+				"position": 6,
+				"impressions": 2,
+				"seen": "2026-12-07"
+			},
+			"swiss international style": {
+				"position": 10,
+				"impressions": 2,
+				"seen": "2026-12-07"
 			}
 		},
-		"updated": "2026-12-05"
+		"updated": "2026-12-07"
 	},
 	"https://permadi.dev/blog/primary-secondary-tertiary-color-wheel": {
 		"queries": {
