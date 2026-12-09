@@ -77,9 +77,9 @@
 	"https://permadi.dev/id/blog/mengenal-nuxt-js-framework-vue-ssr-ssg": {
 		"queries": {
 			"nuxt": {
-				"position": 23.7,
-				"impressions": 3,
-				"seen": "2026-11-23"
+				"position": 27.2,
+				"impressions": 6,
+				"seen": "2026-12-09"
 			},
 			"nuxt ssg": {
 				"position": 7,
@@ -87,7 +87,7 @@
 				"seen": "2026-11-11"
 			}
 		},
-		"updated": "2026-11-23"
+		"updated": "2026-12-09"
 	},
 	"https://permadi.dev/id/blog/problem-based-learning-stages-and-syntax": {
 		"queries": {
@@ -454,22 +454,22 @@
 			"traefik vs sqlite": {
 				"position": 10.1,
 				"impressions": 48,
-				"seen": "2026-12-06"
+				"seen": "2026-12-09"
 			},
 			"sqlite vs nomad": {
 				"position": 7.6,
 				"impressions": 11,
-				"seen": "2026-12-06"
+				"seen": "2026-12-09"
 			},
 			"sqlite vs traefik": {
-				"position": 9.5,
-				"impressions": 17,
-				"seen": "2026-11-23"
+				"position": 9.7,
+				"impressions": 30,
+				"seen": "2026-12-09"
 			},
 			"nomad vs sqlite": {
-				"position": 9.7,
-				"impressions": 15,
-				"seen": "2026-11-23"
+				"position": 9.8,
+				"impressions": 16,
+				"seen": "2026-12-09"
 			},
 			"fiber vs sqlite": {
 				"position": 8.7,
@@ -479,10 +479,10 @@
 			"sqlite vs haproxy": {
 				"position": 5.1,
 				"impressions": 19,
-				"seen": "2026-12-06"
+				"seen": "2026-12-09"
 			}
 		},
-		"updated": "2026-12-06"
+		"updated": "2026-12-09"
 	},
 	"https://permadi.dev/blog/nuxt-content-and-technical-seo": {
 		"queries": {
@@ -532,9 +532,9 @@
 	"https://permadi.dev/blog/vite-js-modern-frontend-guide": {
 		"queries": {
 			"vite js": {
-				"position": 8.8,
-				"impressions": 152,
-				"seen": "2026-12-06"
+				"position": 9,
+				"impressions": 173,
+				"seen": "2026-12-09"
 			},
 			"vitejs": {
 				"position": 11.8,
@@ -547,12 +547,17 @@
 				"seen": "2026-11-23"
 			},
 			"how to use vite": {
-				"position": 9.1,
-				"impressions": 12,
-				"seen": "2026-12-06"
+				"position": 9.6,
+				"impressions": 16,
+				"seen": "2026-12-09"
+			},
+			"vite.js": {
+				"position": 7.6,
+				"impressions": 23,
+				"seen": "2026-12-09"
 			}
 		},
-		"updated": "2026-12-06"
+		"updated": "2026-12-09"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
