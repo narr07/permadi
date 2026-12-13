@@ -37,9 +37,9 @@
 				"seen": "2026-10-25"
 			},
 			"accelerated learning techniques": {
-				"position": 25.2,
-				"impressions": 33,
-				"seen": "2026-12-10"
+				"position": 25.3,
+				"impressions": 38,
+				"seen": "2026-12-13"
 			},
 			"accelerated learning": {
 				"position": 37,
@@ -49,10 +49,10 @@
 			"accelerated learning examples": {
 				"position": 28.5,
 				"impressions": 18,
-				"seen": "2026-12-10"
+				"seen": "2026-12-13"
 			}
 		},
-		"updated": "2026-12-10"
+		"updated": "2026-12-13"
 	},
 	"https://permadi.dev/blog/accelerated-learning-cara-belajar-cepat": {
 		"queries": {
@@ -633,5 +633,15 @@
 			}
 		},
 		"updated": "2026-12-12"
+	},
+	"https://permadi.dev/blog/literacy-and-numeracy-concepts": {
+		"queries": {
+			"literacy and numeracy": {
+				"position": 31.9,
+				"impressions": 9,
+				"seen": "2026-12-13"
+			}
+		},
+		"updated": "2026-12-13"
 	}
 }
