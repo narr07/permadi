@@ -2,9 +2,9 @@
 	"https://permadi.dev/blog/what-is-swiss-style-design": {
 		"queries": {
 			"swiss style": {
-				"position": 17.8,
-				"impressions": 127,
-				"seen": "2026-12-11"
+				"position": 17.7,
+				"impressions": 135,
+				"seen": "2026-12-14"
 			},
 			"swiss design": {
 				"position": 21.6,
@@ -17,7 +17,7 @@
 				"seen": "2026-10-29"
 			}
 		},
-		"updated": "2026-12-11"
+		"updated": "2026-12-14"
 	},
 	"https://permadi.dev/blog/accelerated-learning-fast-learning-methods": {
 		"queries": {
@@ -108,8 +108,8 @@
 			},
 			"swiss style design": {
 				"position": 10.2,
-				"impressions": 89,
-				"seen": "2026-12-11"
+				"impressions": 99,
+				"seen": "2026-12-14"
 			},
 			"swiss style": {
 				"position": 7.7,
@@ -118,8 +118,8 @@
 			},
 			"swiss design": {
 				"position": 8.9,
-				"impressions": 75,
-				"seen": "2026-12-11"
+				"impressions": 76,
+				"seen": "2026-12-14"
 			},
 			"swiss design style": {
 				"position": 13.1,
@@ -162,7 +162,7 @@
 				"seen": "2026-12-07"
 			}
 		},
-		"updated": "2026-12-11"
+		"updated": "2026-12-14"
 	},
 	"https://permadi.dev/blog/primary-secondary-tertiary-color-wheel": {
 		"queries": {
@@ -172,9 +172,9 @@
 				"seen": "2026-12-11"
 			},
 			"color wheel primary secondary tertiary": {
-				"position": 17.7,
-				"impressions": 163,
-				"seen": "2026-12-11"
+				"position": 17.9,
+				"impressions": 172,
+				"seen": "2026-12-14"
 			},
 			"primary secondary and tertiary colour wheel": {
 				"position": 20.1,
@@ -377,7 +377,7 @@
 				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-12-11"
+		"updated": "2026-12-14"
 	},
 	"http://permadi.dev/blog/kinesthetic-learning-methods": {
 		"queries": {
@@ -439,10 +439,10 @@
 			"ui/ux artist": {
 				"position": 25.5,
 				"impressions": 8,
-				"seen": "2026-12-05"
+				"seen": "2026-12-14"
 			}
 		},
-		"updated": "2026-12-05"
+		"updated": "2026-12-14"
 	},
 	"https://permadi.dev/blog/modern-backend-architecture-edge-serverless": {
 		"queries": {
@@ -622,12 +622,12 @@
 	"https://permadi.dev/blog/designing-educational-posters": {
 		"queries": {
 			"educational posters design": {
-				"position": 18.2,
-				"impressions": 5,
-				"seen": "2026-12-08"
+				"position": 18.4,
+				"impressions": 8,
+				"seen": "2026-12-14"
 			}
 		},
-		"updated": "2026-12-08"
+		"updated": "2026-12-14"
 	},
 	"https://permadi.dev/blog/modern-fullstack-guide-nuxt-js": {
 		"queries": {
