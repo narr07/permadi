@@ -495,6 +495,10 @@ export default defineNuxtConfig({
 			swr: 3600,
 		},
 
+		// SIBOS berganti nama menjadi SiLajur: alihkan halaman projek lama.
+		'/id/projek/sibos': { redirect: { to: '/id/projek/silajur', statusCode: 301 } },
+		'/projects/sibos': { redirect: { to: '/projects/silajur', statusCode: 301 } },
+
 		// Seluruh halaman HTML: sajikan instan dari Edge CDN Cloudflare + Security Headers
 		'/**': {
 			headers: {
