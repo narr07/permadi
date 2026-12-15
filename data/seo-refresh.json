@@ -543,8 +543,8 @@
 		"queries": {
 			"vite js": {
 				"position": 8.9,
-				"impressions": 195,
-				"seen": "2026-12-12"
+				"impressions": 196,
+				"seen": "2026-12-15"
 			},
 			"vitejs": {
 				"position": 11.8,
@@ -557,17 +557,22 @@
 				"seen": "2026-11-23"
 			},
 			"how to use vite": {
-				"position": 9,
-				"impressions": 86,
-				"seen": "2026-12-12"
+				"position": 8.3,
+				"impressions": 129,
+				"seen": "2026-12-15"
 			},
 			"vite.js": {
 				"position": 7.6,
 				"impressions": 23,
 				"seen": "2026-12-09"
+			},
+			"vite best practices": {
+				"position": 7.2,
+				"impressions": 11,
+				"seen": "2026-12-15"
 			}
 		},
-		"updated": "2026-12-12"
+		"updated": "2026-12-15"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
@@ -632,17 +637,17 @@
 	"https://permadi.dev/blog/modern-fullstack-guide-nuxt-js": {
 		"queries": {
 			"how to use nuxt": {
-				"position": 6.5,
-				"impressions": 33,
-				"seen": "2026-12-12"
+				"position": 6.7,
+				"impressions": 37,
+				"seen": "2026-12-15"
 			},
 			"nuxt best practices": {
-				"position": 7.1,
-				"impressions": 113,
-				"seen": "2026-12-12"
+				"position": 7.6,
+				"impressions": 170,
+				"seen": "2026-12-15"
 			}
 		},
-		"updated": "2026-12-12"
+		"updated": "2026-12-15"
 	},
 	"https://permadi.dev/blog/literacy-and-numeracy-concepts": {
 		"queries": {
@@ -653,5 +658,15 @@
 			}
 		},
 		"updated": "2026-12-13"
+	},
+	"https://permadi.dev/blog/nuxt-js-architecture-guide": {
+		"queries": {
+			"what is nuxt": {
+				"position": 7.5,
+				"impressions": 725,
+				"seen": "2026-12-15"
+			}
+		},
+		"updated": "2026-12-15"
 	}
 }
