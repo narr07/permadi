@@ -168,88 +168,88 @@
 		}
 	},
 	"2026-12": {
-		"usd": 16.3054,
-		"runs": 19,
+		"usd": 17.0968,
+		"runs": 20,
 		"providers": {
 			"aistudio": 0.2624,
-			"vertex": 16.0433
+			"vertex": 16.8347
 		},
 		"last": {
 			"label": "auto",
-			"date": "2026-12-18T09:58:11.611Z",
-			"usd": 0.8417,
+			"date": "2026-12-19T09:31:33.402Z",
+			"usd": 0.7914,
 			"calls": [
 				{
 					"stage": "topic-pick",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0145
+					"usd": 0.0117
 				},
 				{
 					"stage": "gkp-pick",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0084
+					"usd": 0.0049
 				},
 				{
 					"stage": "book-query",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0029
+					"usd": 0.0024
 				},
 				{
 					"stage": "research",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0182
+					"usd": 0.0173
 				},
 				{
 					"stage": "draft-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.1084
+					"usd": 0.1038
 				},
 				{
 					"stage": "edit-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.113
+					"usd": 0.1082
 				},
 				{
 					"stage": "humanize-id",
 					"model": "gemini-4-argon",
 					"provider": "vertex",
-					"usd": 0.1161
+					"usd": 0.1107
 				},
 				{
 					"stage": "english",
 					"model": "gemini-3.1-pro-preview",
 					"provider": "vertex",
-					"usd": 0.1649
+					"usd": 0.1333
 				},
 				{
 					"stage": "metadata",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0134
+					"usd": 0.0159
 				},
 				{
 					"stage": "cover-1",
 					"model": "gemini-3-pro-image",
 					"provider": "vertex",
-					"usd": 0.139
+					"usd": 0.1393
 				},
 				{
 					"stage": "cover-review",
 					"model": "gemini-3.8-flash",
 					"provider": "vertex",
-					"usd": 0.0022
+					"usd": 0.0024
 				},
 				{
 					"stage": "cover-1",
 					"model": "gemini-3-pro-image",
 					"provider": "vertex",
-					"usd": 0.1391
+					"usd": 0.1399
 				},
 				{
 					"stage": "cover-review",
