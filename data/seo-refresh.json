@@ -544,40 +544,400 @@
 			"vite js": {
 				"position": 9.1,
 				"impressions": 200,
-				"seen": "2026-12-18"
+				"seen": "2026-12-21"
 			},
 			"vitejs": {
-				"position": 11.8,
-				"impressions": 4,
-				"seen": "2026-11-23"
+				"position": 15.6,
+				"impressions": 48,
+				"seen": "2026-12-21"
 			},
 			"what is vitejs": {
 				"position": 10.8,
-				"impressions": 4,
-				"seen": "2026-11-23"
+				"impressions": 6,
+				"seen": "2026-12-21"
 			},
 			"how to use vite": {
 				"position": 7.6,
 				"impressions": 266,
-				"seen": "2026-12-18"
+				"seen": "2026-12-21"
 			},
 			"vite.js": {
 				"position": 7.6,
-				"impressions": 23,
-				"seen": "2026-12-09"
+				"impressions": 29,
+				"seen": "2026-12-21"
 			},
 			"vite best practices": {
 				"position": 6.3,
 				"impressions": 45,
-				"seen": "2026-12-18"
+				"seen": "2026-12-21"
 			},
 			"what is vite": {
 				"position": 13,
 				"impressions": 304,
-				"seen": "2026-12-18"
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for side sleepers": {
+				"position": 6.7,
+				"impressions": 158,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for bartenders": {
+				"position": 6.9,
+				"impressions": 100,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for families": {
+				"position": 5.2,
+				"impressions": 43,
+				"seen": "2026-12-21"
+			},
+			"pandas vs vite": {
+				"position": 4.2,
+				"impressions": 42,
+				"seen": "2026-12-21"
+			},
+			"vite vs pandas": {
+				"position": 4.5,
+				"impressions": 41,
+				"seen": "2026-12-21"
+			},
+			"homebrew vs vite": {
+				"position": 6.3,
+				"impressions": 38,
+				"seen": "2026-12-21"
+			},
+			"vite vs langchain": {
+				"position": 7.2,
+				"impressions": 27,
+				"seen": "2026-12-21"
+			},
+			"vite vs vim": {
+				"position": 4.2,
+				"impressions": 27,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for men": {
+				"position": 5.8,
+				"impressions": 26,
+				"seen": "2026-12-21"
+			},
+			"vite vs yarn": {
+				"position": 8.7,
+				"impressions": 26,
+				"seen": "2026-12-21"
+			},
+			"vite vs vault": {
+				"position": 6.4,
+				"impressions": 25,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for back sleepers": {
+				"position": 8.1,
+				"impressions": 24,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for digital nomads": {
+				"position": 8.5,
+				"impressions": 24,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for light sleepers": {
+				"position": 8.6,
+				"impressions": 22,
+				"seen": "2026-12-21"
+			},
+			"langchain vs vite": {
+				"position": 8.3,
+				"impressions": 21,
+				"seen": "2026-12-21"
+			},
+			"vite vs curl": {
+				"position": 7.6,
+				"impressions": 17,
+				"seen": "2026-12-21"
+			},
+			"vite javascript": {
+				"position": 15.9,
+				"impressions": 16,
+				"seen": "2026-12-21"
+			},
+			"vite vs vagrant": {
+				"position": 7.2,
+				"impressions": 16,
+				"seen": "2026-12-21"
+			},
+			"vite vs vue": {
+				"position": 11,
+				"impressions": 14,
+				"seen": "2026-12-21"
+			},
+			"vite vs javascript": {
+				"position": 7,
+				"impressions": 13,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for office workers": {
+				"position": 9.5,
+				"impressions": 12,
+				"seen": "2026-12-21"
+			},
+			"vite vs homebrew": {
+				"position": 8.6,
+				"impressions": 12,
+				"seen": "2026-12-21"
+			},
+			"vite vs matlab": {
+				"position": 8.7,
+				"impressions": 12,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for commuters": {
+				"position": 9.1,
+				"impressions": 11,
+				"seen": "2026-12-21"
+			},
+			"vite vs git": {
+				"position": 5.4,
+				"impressions": 11,
+				"seen": "2026-12-21"
+			},
+			"vault vs vite": {
+				"position": 4.5,
+				"impressions": 10,
+				"seen": "2026-12-21"
+			},
+			"vite npm": {
+				"position": 23.5,
+				"impressions": 10,
+				"seen": "2026-12-21"
+			},
+			"vite vs circleci": {
+				"position": 5.9,
+				"impressions": 10,
+				"seen": "2026-12-21"
+			},
+			"vite vs rollup": {
+				"position": 6,
+				"impressions": 10,
+				"seen": "2026-12-21"
+			},
+			"javascript vite": {
+				"position": 11.1,
+				"impressions": 9,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for small business": {
+				"position": 7.7,
+				"impressions": 9,
+				"seen": "2026-12-21"
+			},
+			"js vite": {
+				"position": 7.3,
+				"impressions": 8,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for heavy sleepers": {
+				"position": 7,
+				"impressions": 8,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for outdoor enthusiasts": {
+				"position": 8.1,
+				"impressions": 8,
+				"seen": "2026-12-21"
+			},
+			"vite vs couchdb": {
+				"position": 4.4,
+				"impressions": 8,
+				"seen": "2026-12-21"
+			},
+			"vite vs dart": {
+				"position": 4.5,
+				"impressions": 8,
+				"seen": "2026-12-21"
+			},
+			"git vs vite": {
+				"position": 4.9,
+				"impressions": 7,
+				"seen": "2026-12-21"
+			},
+			"javascript vs vite": {
+				"position": 6.7,
+				"impressions": 7,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for entrepreneurs": {
+				"position": 8.9,
+				"impressions": 7,
+				"seen": "2026-12-21"
+			},
+			"vite vs solidjs": {
+				"position": 4.3,
+				"impressions": 7,
+				"seen": "2026-12-21"
+			},
+			"vite framework": {
+				"position": 19.5,
+				"impressions": 6,
+				"seen": "2026-12-21"
+			},
+			"nomad vs vite": {
+				"position": 10.2,
+				"impressions": 5,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for single parents": {
+				"position": 8.8,
+				"impressions": 5,
+				"seen": "2026-12-21"
+			},
+			"what is vite js": {
+				"position": 27,
+				"impressions": 5,
+				"seen": "2026-12-21"
+			},
+			"vite coding": {
+				"position": 9.5,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite programming": {
+				"position": 8.5,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for freelancers": {
+				"position": 5.3,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for homeowners": {
+				"position": 10,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite vs alpine.js": {
+				"position": 5.3,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite vs neo4j": {
+				"position": 5.5,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite vs postman": {
+				"position": 5,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vite vs selenium": {
+				"position": 8,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"vue vs vite": {
+				"position": 8.5,
+				"impressions": 4,
+				"seen": "2026-12-21"
+			},
+			"dart vs vite": {
+				"position": 8.3,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite": {
+				"position": 5.7,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite explained": {
+				"position": 8,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite frontend": {
+				"position": 20,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite javascript framework": {
+				"position": 15.3,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial": {
+				"position": 8,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite tutorial for baristas": {
+				"position": 9.7,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"vite vs npm": {
+				"position": 9.3,
+				"impressions": 3,
+				"seen": "2026-12-21"
+			},
+			"node js vite": {
+				"position": 9,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"pip vs vite": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite components": {
+				"position": 10.5,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite frameworks": {
+				"position": 7,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite js framework": {
+				"position": 9,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite package": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite vs flatpak": {
+				"position": 5,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vite vs jq": {
+				"position": 9,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"vitejs npm": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"what is npm vite": {
+				"position": 9.5,
+				"impressions": 2,
+				"seen": "2026-12-21"
+			},
+			"what is vite written in": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2026-12-21"
 			}
 		},
-		"updated": "2026-12-18"
+		"updated": "2026-12-21"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
