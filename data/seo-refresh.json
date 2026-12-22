@@ -37,9 +37,9 @@
 				"seen": "2026-10-25"
 			},
 			"accelerated learning techniques": {
-				"position": 26.2,
-				"impressions": 46,
-				"seen": "2026-12-19"
+				"position": 26.6,
+				"impressions": 48,
+				"seen": "2026-12-22"
 			},
 			"accelerated learning": {
 				"position": 37,
@@ -49,10 +49,10 @@
 			"accelerated learning examples": {
 				"position": 28.5,
 				"impressions": 18,
-				"seen": "2026-12-19"
+				"seen": "2026-12-22"
 			}
 		},
-		"updated": "2026-12-19"
+		"updated": "2026-12-22"
 	},
 	"https://permadi.dev/blog/accelerated-learning-cara-belajar-cepat": {
 		"queries": {
@@ -1033,5 +1033,15 @@
 			}
 		},
 		"updated": "2026-12-21"
+	},
+	"https://permadi.dev/blog/revised-blooms-taxonomy-guide": {
+		"queries": {
+			"bloom's taxonomy verbs 2024": {
+				"position": 7.5,
+				"impressions": 13,
+				"seen": "2026-12-22"
+			}
+		},
+		"updated": "2026-12-22"
 	}
 }
