@@ -454,7 +454,7 @@
 			"traefik vs sqlite": {
 				"position": 10.1,
 				"impressions": 48,
-				"seen": "2026-12-21"
+				"seen": "2026-12-24"
 			},
 			"sqlite vs nomad": {
 				"position": 7.6,
@@ -492,7 +492,7 @@
 				"seen": "2026-12-14"
 			}
 		},
-		"updated": "2026-12-21"
+		"updated": "2026-12-24"
 	},
 	"https://permadi.dev/blog/nuxt-content-and-technical-seo": {
 		"queries": {
@@ -559,7 +559,7 @@
 			"how to use vite": {
 				"position": 7.6,
 				"impressions": 266,
-				"seen": "2026-12-21"
+				"seen": "2026-12-24"
 			},
 			"vite.js": {
 				"position": 7.6,
@@ -574,7 +574,7 @@
 			"what is vite": {
 				"position": 13,
 				"impressions": 304,
-				"seen": "2026-12-21"
+				"seen": "2026-12-24"
 			},
 			"vite tutorial for side sleepers": {
 				"position": 6.7,
@@ -937,7 +937,7 @@
 				"seen": "2026-12-21"
 			}
 		},
-		"updated": "2026-12-21"
+		"updated": "2026-12-24"
 	},
 	"https://permadi.dev/blog/discovery-learning-and-inquiry-stages-for-class": {
 		"queries": {
@@ -1009,10 +1009,10 @@
 			"nuxt best practices": {
 				"position": 7.6,
 				"impressions": 172,
-				"seen": "2026-12-21"
+				"seen": "2026-12-24"
 			}
 		},
-		"updated": "2026-12-21"
+		"updated": "2026-12-24"
 	},
 	"https://permadi.dev/blog/literacy-and-numeracy-concepts": {
 		"queries": {
@@ -1029,10 +1029,10 @@
 			"what is nuxt": {
 				"position": 7.9,
 				"impressions": 1879,
-				"seen": "2026-12-21"
+				"seen": "2026-12-24"
 			}
 		},
-		"updated": "2026-12-21"
+		"updated": "2026-12-24"
 	},
 	"https://permadi.dev/blog/revised-blooms-taxonomy-guide": {
 		"queries": {
@@ -1043,5 +1043,15 @@
 			}
 		},
 		"updated": "2026-12-22"
+	},
+	"https://permadi.dev/id/blog/fungsi-dan-fitur-github": {
+		"queries": {
+			"github": {
+				"position": 9.7,
+				"impressions": 109,
+				"seen": "2026-12-24"
+			}
+		},
+		"updated": "2026-12-24"
 	}
 }
