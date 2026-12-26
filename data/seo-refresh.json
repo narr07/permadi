@@ -2,9 +2,9 @@
 	"https://permadi.dev/blog/what-is-swiss-style-design": {
 		"queries": {
 			"swiss style": {
-				"position": 19.2,
-				"impressions": 142,
-				"seen": "2026-12-23"
+				"position": 19.9,
+				"impressions": 145,
+				"seen": "2026-12-26"
 			},
 			"swiss design": {
 				"position": 21.6,
@@ -17,7 +17,7 @@
 				"seen": "2026-10-29"
 			}
 		},
-		"updated": "2026-12-23"
+		"updated": "2026-12-26"
 	},
 	"https://permadi.dev/blog/accelerated-learning-fast-learning-methods": {
 		"queries": {
@@ -107,9 +107,9 @@
 				"seen": "2026-12-07"
 			},
 			"swiss style design": {
-				"position": 10.2,
-				"impressions": 109,
-				"seen": "2026-12-23"
+				"position": 10.8,
+				"impressions": 110,
+				"seen": "2026-12-26"
 			},
 			"swiss style": {
 				"position": 7.7,
@@ -124,7 +124,7 @@
 			"swiss design style": {
 				"position": 13.1,
 				"impressions": 24,
-				"seen": "2026-12-07"
+				"seen": "2026-12-26"
 			},
 			"gaya swiss": {
 				"position": 8.7,
@@ -162,7 +162,7 @@
 				"seen": "2026-12-07"
 			}
 		},
-		"updated": "2026-12-23"
+		"updated": "2026-12-26"
 	},
 	"https://permadi.dev/blog/primary-secondary-tertiary-color-wheel": {
 		"queries": {
@@ -172,9 +172,9 @@
 				"seen": "2026-12-23"
 			},
 			"color wheel primary secondary tertiary": {
-				"position": 19,
-				"impressions": 214,
-				"seen": "2026-12-23"
+				"position": 19.4,
+				"impressions": 228,
+				"seen": "2026-12-26"
 			},
 			"primary secondary and tertiary colour wheel": {
 				"position": 20.1,
@@ -377,7 +377,7 @@
 				"seen": "2026-11-30"
 			}
 		},
-		"updated": "2026-12-23"
+		"updated": "2026-12-26"
 	},
 	"http://permadi.dev/blog/kinesthetic-learning-methods": {
 		"queries": {
@@ -992,12 +992,12 @@
 	"https://permadi.dev/blog/designing-educational-posters": {
 		"queries": {
 			"educational posters design": {
-				"position": 24,
-				"impressions": 22,
-				"seen": "2026-12-23"
+				"position": 24.7,
+				"impressions": 28,
+				"seen": "2026-12-26"
 			}
 		},
-		"updated": "2026-12-23"
+		"updated": "2026-12-26"
 	},
 	"https://permadi.dev/blog/modern-fullstack-guide-nuxt-js": {
 		"queries": {
@@ -1053,5 +1053,20 @@
 			}
 		},
 		"updated": "2026-12-24"
+	},
+	"https://permadi.dev/id/blog/lingkaran-warna-primer-sekunder-tersier": {
+		"queries": {
+			"seorang siswa ingin memperbaiki lingkaran warna yang dibuatnya karena warna-warna yang dihasilkan tidak menunjukkan perbedaan yang jelas antara warna sekunder dan tersier. langkah evaluasi yang paling tepat adalah ... * 2 poin mengganti seluruh warna dengan warna hitam dan putih. mengulang pencampuran dengan memperhatikan jenis dan posisi warna dalam lingkaran warna. menghilangkan warna primer dari lingkaran warna. menggunakan satu warna saja untuk seluruh lingkaran. menambahkan air sebanyak mungkin agar warna menjadi lebih terang.": {
+				"position": 8.1,
+				"impressions": 70,
+				"seen": "2026-12-26"
+			},
+			"pencampuran antara satu warna primer dengan satu warna sekunder yang bersebelahan dalam lingkaran warna akan menghasilkan warna... * a. netral b. monokromatik c. tersier d. analogis e. akromatik": {
+				"position": 9.4,
+				"impressions": 25,
+				"seen": "2026-12-26"
+			}
+		},
+		"updated": "2026-12-26"
 	}
 }
