@@ -657,6 +657,9 @@ export default defineNuxtConfig({
 			deployConfig: true,
 			// Matikan alamat *.workers.dev: WAF zone permadi.dev tidak berlaku di sana, jadi bot bisa memicu SSR tanpa disaring
 			wrangler: {
+				// WeakRef baru aktif bawaan sejak compatibility date 2025-05-05; dipakai nuxt-site-config 5.2 di setiap SSR,
+				// tanpa ini semua halaman yang tidak di-prerender (404, galeri) menjawab 500
+				compatibility_flags: ['enable_weak_ref'],
 				// Nama Worker yang sudah ada di Cloudflare; tanpa ini Nitro menebak dari remote git (narr07-permadi)
 				name: 'permadi',
 				workers_dev: false,
