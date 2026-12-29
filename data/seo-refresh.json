@@ -113,8 +113,8 @@
 			},
 			"swiss style design": {
 				"position": 10.8,
-				"impressions": 110,
-				"seen": "2026-12-26"
+				"impressions": 111,
+				"seen": "2026-12-29"
 			},
 			"swiss style": {
 				"position": 7.7,
@@ -167,7 +167,7 @@
 				"seen": "2026-12-07"
 			}
 		},
-		"updated": "2026-12-26"
+		"updated": "2026-12-29"
 	},
 	"https://permadi.dev/blog/primary-secondary-tertiary-color-wheel": {
 		"queries": {
@@ -1070,8 +1070,33 @@
 				"position": 9.4,
 				"impressions": 25,
 				"seen": "2026-12-26"
+			},
+			"color wheel primary secondary tertiary": {
+				"position": null,
+				"impressions": null,
+				"seen": "2026-12-29"
 			}
 		},
-		"updated": "2026-12-26"
+		"updated": "2026-12-29"
+	},
+	"https://permadi.dev/id/blog/panduan-ukuran-poster-canva": {
+		"queries": {
+			"poster size in canva in px": {
+				"position": null,
+				"impressions": null,
+				"seen": "2026-12-29"
+			}
+		},
+		"updated": "2026-12-29"
+	},
+	"https://permadi.dev/id/blog/teknik-membuat-poster-pendidikan": {
+		"queries": {
+			"educational posters design": {
+				"position": null,
+				"impressions": null,
+				"seen": "2026-12-29"
+			}
+		},
+		"updated": "2026-12-29"
 	}
 }
