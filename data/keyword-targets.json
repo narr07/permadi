@@ -68,17 +68,6 @@
 		],
 		"tech": [
 			{
-				"topic": "Google Apps Script untuk pemula: pengertian dan contoh otomatisasi Google Spreadsheet",
-				"keyword": "apps script",
-				"secondary": [
-					"apps script adalah",
-					"google apps script",
-					"belajar apps script"
-				],
-				"volume": 50000,
-				"kd": null
-			},
-			{
 				"topic": "TypeScript untuk pemula: pengertian, perbedaan dengan JavaScript, dan contohnya",
 				"keyword": "typescript",
 				"secondary": [
