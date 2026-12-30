@@ -16,14 +16,14 @@ export default defineMcpTool({
 			profession: isId
 				? 'Frontend Developer, Desainer Grafis, dan Guru SD'
 				: 'Frontend Developer, Graphic Designer, and Elementary School Teacher',
-			languages: ['Bahasa Indonesia (/id)', 'English (/en)'],
+			languages: ['Bahasa Indonesia (/id)', 'English (/)'],
 			routes: {
-				home: isId ? '/id' : '/en',
-				blog: isId ? '/id/blog' : '/en/blog',
-				projects: isId ? '/id/projek' : '/en/projects',
-				gallery: isId ? '/id/galeri' : '/en/gallery',
-				about: isId ? '/id/tentang' : '/en/about',
-				contact: isId ? '/id/kontak' : '/en/contact',
+				home: isId ? '/id' : '/',
+				blog: isId ? '/id/blog' : '/blog',
+				projects: isId ? '/id/projek' : '/projects',
+				gallery: isId ? '/id/galeri' : '/gallery',
+				about: isId ? '/id/tentang' : '/about',
+				contact: isId ? '/id/kontak' : '/contact',
 			},
 			features: [
 				'Arsitektur Nuxt 4 + UnoCSS (Bento Grid Minimalis & Tipografi Golden Ratio)',

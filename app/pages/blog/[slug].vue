@@ -304,6 +304,15 @@ watch(
 	{ deep: true },
 )
 
+// Tanggal penyegaran dicatat generator di data/refresh-log.json per nomor artikel. Hanya dibaca saat SSR,
+// jadi berkasnya tidak ikut ke bundel browser.
+const refreshLog: Record<string, string> = import.meta.server ? (await import('~~/data/refresh-log.json')).default : {}
+const publishedDate = computed(() => String(post.value?.doc?.date || '').slice(0, 10))
+const modifiedDate = computed(() => {
+	const refreshed = refreshLog[String(post.value?.doc?.idBlog)] || ''
+	return refreshed > publishedDate.value ? refreshed : publishedDate.value
+})
+
 const site = useSiteConfig()
 const canonicalUrl = computed(() => {
 	const currentSlug = post.value?.doc?.slug || cleanSlug(post.value?.doc?.path || requestedSlug.value)
@@ -320,6 +329,8 @@ useSeoMeta({
 	ogTitle: () => post.value?.doc?.title,
 	ogDescription: () => post.value?.doc?.description,
 	ogType: 'article',
+	articlePublishedTime: () => publishedDate.value,
+	articleModifiedTime: () => modifiedDate.value,
 	ogUrl: () => canonicalUrl.value,
 })
 
@@ -334,7 +345,7 @@ useSchemaOrg([
 		headline: () => post.value?.doc?.title || '',
 		description: () => post.value?.doc?.description || '',
 		datePublished: () => post.value?.doc?.date,
-		dateModified: () => post.value?.doc?.date,
+		dateModified: () => modifiedDate.value,
 		author: {
 			name: 'Dinar Permadi Yusup',
 			url: 'https://permadi.dev',

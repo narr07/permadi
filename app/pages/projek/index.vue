@@ -115,7 +115,7 @@ function getPaginationUrl(pageNumber: number) {
 const site = useSiteConfig()
 
 useSeoMeta({
-	title: computed(() => page.value?.title || (locale.value === 'id' ? 'Projek & Studi Kasus' : 'Projects & Case Studies')),
+	title: computed(() => locale.value === 'id' ? 'Projek Aplikasi Web, Mobile & Desain' : 'Web, Mobile & Design Projects'),
 	description: computed(() => page.value?.description || (locale.value === 'id' ? 'Portofolio projek rekayasa web dan desain grafis.' : 'Web engineering and graphic design project portfolio.')),
 })
 

@@ -41,7 +41,8 @@ async function getFeedArticles(event: H3Event): Promise<FeedItem[]> {
 
 		items = rawList.map((post: any) => ({
 			title: post.title || 'Untitled',
-			link: `${domain}/${post._locale}/blog/${post.slug}`,
+			// Bahasa Inggris adalah locale default tanpa prefix (/blog, bukan /en/blog)
+			link: `${domain}${post._locale === 'id' ? '/id' : ''}/blog/${post.slug}`,
 			description: post.description || '',
 			date: post.date ? new Date(post.date) : new Date(),
 			category: post.category,

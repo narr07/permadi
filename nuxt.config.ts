@@ -140,8 +140,8 @@ export default defineNuxtConfig({
 		title: 'Dinar Permadi Yusup | Permadi (Web Developer & Designer)',
 		description: 'Dokumentasi, artikel blog teknis, dan portofolio karya frontend developer & desainer grafis (Dinar Permadi Yusup) dalam Bahasa Indonesia dan English.',
 		notes: [
-			'Website ini tersedia penuh dalam dua bahasa: Bahasa Indonesia (/id) dan English (/en).',
-			'This website is fully available in two languages: Indonesian (/id) and English (/en).',
+			'Website ini tersedia penuh dalam dua bahasa: Bahasa Indonesia (/id) dan English (/, tanpa prefix).',
+			'This website is fully available in two languages: Indonesian (/id) and English (/, no prefix).',
 			'Raw markdown format for all pages, blog posts, and projects is accessible directly via the /raw/<path>.md endpoint.',
 		],
 		sections: [
@@ -541,7 +541,8 @@ export default defineNuxtConfig({
 				'CDN-Cache-Control': 'max-age=31536000',
 			},
 		},
-		'/projects/**': {
+		// Hanya gambar: halaman HTML /projects/<slug> ada di folder yang sama dan tidak boleh di-cache permanen
+		'/projects/*.webp': {
 			headers: {
 				'Cache-Control': 'public, max-age=31536000, immutable',
 				'CDN-Cache-Control': 'max-age=31536000',
@@ -585,6 +586,12 @@ export default defineNuxtConfig({
 				'Content-Security-Policy': 'default-src \'none\'; img-src \'self\' data:; style-src \'unsafe-inline\'; sandbox',
 			},
 		},
+
+		// Salinan mentah untuk pembaca feed dan LLM: boleh dibuka, tidak perlu masuk indeks Google
+		'/raw/**': { robots: false },
+		'/feed.xml': { headers: { 'X-Robots-Tag': 'noindex' } },
+		'/feed.atom': { headers: { 'X-Robots-Tag': 'noindex' } },
+		'/feed.json': { headers: { 'X-Robots-Tag': 'noindex' } },
 
 		// API routes tidak di-prerender
 		'/api/**': {

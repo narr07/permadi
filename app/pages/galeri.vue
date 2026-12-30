@@ -204,7 +204,7 @@ useHead(() => ({
 }))
 
 useSeoMeta({
-	title: () => page.value?.title || (locale.value === 'id' ? 'Galeri Visual & Dokumentasi | Permadi' : 'Visual Gallery & Documentation | Permadi'),
+	title: () => locale.value === 'id' ? 'Galeri Karya Grafis & Foto' : 'Graphic Work & Photo Gallery',
 	description: () => page.value?.description || (locale.value === 'id' ? 'Arsip dokumentasi visual, seni grafis, dan fotografi karya Dinar Permadi Yusup.' : 'Visual documentation archive, graphic arts, and photography by Dinar Permadi Yusup.'),
 	author: () => 'Dinar Permadi Yusup',
 	colorScheme: 'light dark',

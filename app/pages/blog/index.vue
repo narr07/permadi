@@ -109,7 +109,7 @@ function getPaginationUrl(pageNumber: number) {
 const site = useSiteConfig()
 
 useSeoMeta({
-	title: computed(() => page.value?.title || (locale.value === 'id' ? 'Blog & Catatan Teknis' : 'Blog & Technical Notes')),
+	title: computed(() => locale.value === 'id' ? 'Blog Desain, Teknologi Web & Pendidikan' : 'Blog on Design, Web Tech & Education'),
 	description: computed(() => page.value?.description || (locale.value === 'id' ? 'Kumpulan tulisan seputar pemrograman web, sistem antarmuka, dan teknologi pendidikan.' : 'Articles and notes on web engineering, UI systems, and education.')),
 	ogTitle: computed(() => page.value?.title || 'Blog & Catatan Teknis'),
 	ogDescription: computed(() => page.value?.description || 'Arsip catatan teknis Dinar Permadi Yusup.'),

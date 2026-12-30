@@ -20,6 +20,12 @@ async function resolveSite(token) {
 	return site
 }
 
+// Kueri buatan mesin ("vite tutorial for side sleepers") dan soal ujian yang ditempel utuh ikut tercatat di
+// Search Console. Kalau dijadikan bahan artikel, hasilnya bagian yang tidak nyambung dengan topik.
+// ponytail: daftar persona manual, tambah kata bila pola baru muncul di data/seo-refresh.json
+const PERSONA = /\bfor (?:\w+ ){0,2}(?:sleepers?|moms?|dads?|parents|families|men|women|bartenders?|baristas?|nomads?|commuters?|office workers?|freelancers?|entrepreneurs?|small business(?:es)?)\b/i
+export const isJunkQuery = query => PERSONA.test(query) || query.split(/\s+/).length > 12
+
 const isoDate = daysAgo => new Date(Date.now() - daysAgo * 864e5).toISOString().slice(0, 10)
 
 /**
@@ -47,6 +53,8 @@ export async function fetchSearchOpportunities(account, { days = 90, minImpressi
 	const byQuery = new Map()
 	for (const row of (await response.json()).rows || []) {
 		const [query, page] = row.keys
+		if (isJunkQuery(query))
+			continue
 		// Properti domain ikut memuat subdomain (mis. guru.permadi.dev); saring bila diminta
 		if (hostname && new URL(page).hostname !== hostname)
 			continue

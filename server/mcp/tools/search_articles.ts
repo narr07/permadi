@@ -44,8 +44,8 @@ export default defineMcpTool({
 					date: item.date,
 					tags: item.tags || [],
 					readingTime: item.readingTime ? `${item.readingTime} min read` : undefined,
-					url: `https://permadi.dev/${locale}/blog/${item.slug}`,
-					rawMarkdownUrl: `https://permadi.dev/raw/${locale}/blog/${item.slug}.md`,
+					url: `https://permadi.dev${locale === 'id' ? '/id' : ''}/blog/${item.slug}`,
+					rawMarkdownUrl: `https://permadi.dev/raw${locale === 'id' ? '/id' : ''}/blog/${item.slug}.md`,
 				})),
 			}
 		}

@@ -40,8 +40,8 @@ export default defineMcpTool({
 					featured: Boolean(item.featured),
 					demoUrl: item.demoUrl || item.link,
 					githubUrl: item.githubUrl || item.repo,
-					url: `https://permadi.dev/${locale}/${locale === 'id' ? 'projek' : 'projects'}/${item.slug}`,
-					rawMarkdownUrl: `https://permadi.dev/raw/${locale}/${locale === 'id' ? 'projek' : 'projects'}/${item.slug}.md`,
+					url: `https://permadi.dev${locale === 'id' ? '/id' : ''}/${locale === 'id' ? 'projek' : 'projects'}/${item.slug}`,
+					rawMarkdownUrl: `https://permadi.dev/raw${locale === 'id' ? '/id' : ''}/${locale === 'id' ? 'projek' : 'projects'}/${item.slug}.md`,
 				})),
 			}
 		}
