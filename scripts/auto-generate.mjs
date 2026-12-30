@@ -1191,7 +1191,7 @@ Kembalikan JSON: {"id": ["4-6 istilah Bahasa Indonesia"], "en": ["4-6 padanan at
 		console.warn(`[Books] Query expansion failed (${err.message}); using keywords only.`)
 	}
 
-	const hits = searchLibrary(library, queries, { category })
+	const hits = searchLibrary(library, queries, { category, keyword: primaryKeyword })
 	if (!hits.length) {
 		console.log(`[Books] No relevant passages in ${library.books.length} books (${source}).`)
 		return ''

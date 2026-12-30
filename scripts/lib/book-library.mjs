@@ -252,7 +252,7 @@ export function loadLibrary({ booksDir, indexFile, key }) {
  * @param {object} library hasil loadLibrary
  * @param {string[]} queries istilah atau frasa (ID dan EN)
  */
-export function searchLibrary(library, queries, { category, limit = 8, perBook = 2, maxWords = 3200 } = {}) {
+export function searchLibrary(library, queries, { category, keyword, limit = 8, perBook = 2, maxWords = 3200 } = {}) {
 	const terms = [...new Set(queries.flatMap(q => tokenize(q)))]
 	if (!library || !terms.length)
 		return []
@@ -286,6 +286,9 @@ export function searchLibrary(library, queries, { category, limit = 8, perBook =
 	const k1 = 1.2
 	const b = 0.75
 
+	// Buku yang judulnya memuat kata kunci utama (mis. "Panduan Kokurikuler") didahulukan
+	const inTitle = keyword ? library.books.map(book => fold(book.name).includes(fold(keyword).trim())) : []
+
 	const scored = []
 	for (const { c, len, tf } of stats) {
 		const matched = tf.filter(Boolean).length
@@ -304,6 +307,8 @@ export function searchLibrary(library, queries, { category, limit = 8, perBook =
 		if (category && library.books[bookIdx].cat === category)
 			score *= 1.15
 		score *= library.books[bookIdx].w ?? 1
+		if (inTitle[bookIdx])
+			score *= 1.6
 		scored.push({ score, bookIdx, heading, text })
 	}
 

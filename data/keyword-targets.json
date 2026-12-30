@@ -1,7 +1,48 @@
 {
-	"sumber": "Edu: Semrush & Ahrefs. Art dan tech: Google Keyword Planner 30 Des 2026 (volume = rentang bawah kelompok, kd belum diukur). volume = pencarian per bulan di Indonesia, kd = tingkat persaingan 0-100. Butir dihapus otomatis setelah dipakai.",
+	"sumber": "Edu: Semrush & Ahrefs, ditambah topik dari dokumen Rujukan Kemendikdasmen (kd kosong = belum diukur). Art dan tech: Google Keyword Planner 30 Des 2026 (volume = rentang bawah kelompok, kd belum diukur). volume = pencarian per bulan di Indonesia, kd = tingkat persaingan 0-100. Butir dihapus otomatis setelah dipakai.",
 	"baru": {
 		"edu": [
+			{
+				"topic": "Kokurikuler: pengertian, bentuk kegiatan, dan contoh perencanaannya di SD",
+				"keyword": "kokurikuler",
+				"secondary": [
+					"kokurikuler adalah",
+					"contoh kegiatan kokurikuler",
+					"panduan kokurikuler"
+				],
+				"volume": 50000,
+				"kd": null
+			},
+			{
+				"topic": "Koding dan kecerdasan artifisial di SD: tujuan, materi, dan contoh kegiatan tanpa komputer",
+				"keyword": "koding dan kecerdasan artifisial",
+				"secondary": [
+					"mata pelajaran koding dan kecerdasan artifisial",
+					"koding untuk sd"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Program Pendidikan Individual (PPI): pengertian, langkah menyusun, dan contohnya untuk guru SD",
+				"keyword": "program pendidikan individual",
+				"secondary": [
+					"ppi adalah",
+					"contoh program pendidikan individual"
+				],
+				"volume": null,
+				"kd": null
+			},
+			{
+				"topic": "Modul ajar IPAS kelas 4: komponen dan contoh rancangan pembelajarannya",
+				"keyword": "modul ajar ipas kelas 4",
+				"secondary": [
+					"contoh modul ajar ipas",
+					"modul ajar ipas fase b"
+				],
+				"volume": 500,
+				"kd": null
+			},
 			{
 				"topic": "Pembelajaran mendalam: pengertian, prinsip, dan kerangkanya",
 				"keyword": "pembelajaran mendalam",
