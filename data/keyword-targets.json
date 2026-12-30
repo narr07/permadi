@@ -37,35 +37,6 @@
 		"tech": []
 	},
 	"perbarui": {
-		"sintaks-problem-based-learning": [
-			{
-				"query": "sintaks pbl",
-				"volume": 12100,
-				"kd": 16,
-				"position": 43
-			},
-			{
-				"query": "sintak pbl",
-				"volume": 5400,
-				"kd": 16,
-				"position": 46
-			},
-			{
-				"query": "sintaks pbl dan pjbl",
-				"volume": 590,
-				"kd": 12
-			},
-			{
-				"query": "sintak model pembelajaran pbl",
-				"volume": 480,
-				"kd": 16
-			},
-			{
-				"query": "contoh sintak pbl",
-				"volume": 70,
-				"kd": 12
-			}
-		],
 		"apa-itu-swiss-style-design": [
 			{
 				"query": "style swiss",
