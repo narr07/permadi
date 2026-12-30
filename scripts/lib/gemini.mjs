@@ -98,7 +98,7 @@ const RETRYABLE = new Set([429, 500, 502, 503, 504])
 export const VERTEX_CREDIT_UNTIL = process.env.VERTEX_CREDIT_UNTIL || '2027-01-17'
 // Rem darurat kredit trial: bila belanja Vertex bulan ini melewati batas, pindah ke AI Studio
 // (yang punya anggaran sendiri), supaya run yang macet berulang tidak menguras $300 sekaligus
-const VERTEX_MONTHLY_BUDGET_USD = Number(process.env.VERTEX_MONTHLY_BUDGET_USD || 60)
+const VERTEX_MONTHLY_BUDGET_USD = Number(process.env.VERTEX_MONTHLY_BUDGET_USD || 120)
 let vertexAccount
 
 function providerOrder(apiKey, ledger) {

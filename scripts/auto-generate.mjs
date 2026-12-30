@@ -849,8 +849,8 @@ async function getTopicForCategory(category, customTopic, ai) {
 			topic: target.topic,
 			primaryKeyword: target.keyword,
 			secondaryKeywords: target.secondary || [],
-			source: 'keyword-targets.json (Semrush/Ahrefs)',
-			stats: { searches: target.volume, competition: `KD ${target.kd}` },
+			source: 'keyword-targets.json',
+			stats: { searches: target.volume, competition: target.kd == null ? 'belum diukur' : `KD ${target.kd}` },
 		}
 	}
 
@@ -1042,6 +1042,7 @@ SEO & KATA KUNCI:
 
 KEJUJURAN (E-E-A-T):
 - Fakta, angka, nama, dan tahun hanya dari catatan riset atau pengetahuan umum yang pasti. Jika ragu, tulis secara umum tanpa angka.
+- Hasil penelitian (nama peneliti, persentase, kenaikan nilai) hanya boleh ditulis bila catatan riset memuat judul penelitian DAN tautannya; tautkan judul itu di kalimatnya. Tanpa tautan, hapus klaimnya, jangan sekadar menyebut nama dan tahun.
 - Boleh memakai sudut pandang praktisi (guru/desainer/developer), tetapi DILARANG mengarang anekdot pribadi spesifik, kutipan, testimoni, atau statistik.`
 
 // Jumlah kata prosa, tanpa blok kode, sintaks MDC, dan URL tautan
@@ -1237,7 +1238,7 @@ Tanggal terbit: ${rewrite?.date || today}${rewrite ? `\nMODE TULIS ULANG: artike
 
 Lakukan riset untuk artikel blog berbahasa Indonesia tentang topik di atas. Gunakan Google Search. Tulis catatan riset dalam markdown:
 1. Jawaban inti / definisi yang akurat.
-2. Fakta, data, versi, atau perkembangan terbaru (sebut nama sumber dan tahunnya).
+2. Fakta, data, versi, atau perkembangan terbaru (sebut nama sumber dan tahunnya). Untuk hasil penelitian, tulis judul dan URL halaman yang benar-benar kamu temukan; bila URL tidak ada, jangan cantumkan penelitiannya.
 3. Langkah, contoh, atau penerapan konkret yang bisa langsung dipraktikkan.
 4. Kesalahan umum dan cara menghindarinya.
 5. Pertanyaan yang sering dicari orang tentang topik ini.
@@ -1281,7 +1282,7 @@ Sunting draf di atas. Periksa dan perbaiki:
 2. Semua frasa terlarang, jargon, slang, dan em dash hilang.
 3. Tabel memakai sintaks tabel markdown; tidak ada tabel/diagram ASCII di blok kode.
 4. Kata kunci terdengar wajar, tidak dipaksakan.
-5. Klaim yang tidak didukung riset dihapus atau dibuat umum.
+5. Klaim yang tidak didukung riset dihapus atau dibuat umum. Hasil penelitian tanpa tautan sumber wajib dihapus.
 6. Sintaks komponen MDC benar dan ditutup dengan ::.
 7. Alur antarbagian mengalir, tidak ada pengulangan isi.
 8. Panjang draf saat ini sekitar ${countWords(draft.text)} kata. Bila lebih dari 2200 kata, pangkas bagian yang mengulang atau bertele-tele sampai 1500–2000 kata tanpa membuang langkah praktis, tabel, atau FAQ.

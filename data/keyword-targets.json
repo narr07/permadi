@@ -1,5 +1,5 @@
 {
-	"sumber": "Semrush & Ahrefs, 30 Des 2026 (Indonesia). volume = pencarian per bulan, kd = tingkat persaingan 0-100. Butir dihapus otomatis setelah dipakai.",
+	"sumber": "Edu: Semrush & Ahrefs. Art dan tech: Google Keyword Planner 30 Des 2026 (volume = rentang bawah kelompok, kd belum diukur). volume = pencarian per bulan di Indonesia, kd = tingkat persaingan 0-100. Butir dihapus otomatis setelah dipakai.",
 	"baru": {
 		"edu": [
 			{
@@ -33,8 +33,93 @@
 				"kd": 30
 			}
 		],
-		"art": [],
-		"tech": []
+		"art": [
+			{
+				"topic": "Tipografi: pengertian, jenis, dan contohnya dalam desain grafis",
+				"keyword": "tipografi",
+				"secondary": [
+					"tipografi adalah",
+					"jenis tipografi",
+					"contoh tipografi"
+				],
+				"volume": 50000,
+				"kd": null
+			},
+			{
+				"topic": "Jenis font dan contohnya, serta kapan memakainya",
+				"keyword": "jenis font",
+				"secondary": [
+					"jenis font dan contohnya",
+					"jenis huruf",
+					"jenis font untuk logo"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Design system: pengertian, isi, dan cara memulainya di Figma",
+				"keyword": "design system",
+				"secondary": [
+					"design system figma",
+					"contoh design system"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Ukuran flyer dan poster A3, A4, A5 dalam cm dan piksel",
+				"keyword": "ukuran flyer",
+				"secondary": [
+					"ukuran poster a3",
+					"ukuran poster a4"
+				],
+				"volume": 5000,
+				"kd": null
+			}
+		],
+		"tech": [
+			{
+				"topic": "Google Apps Script untuk pemula: pengertian dan contoh otomatisasi Google Spreadsheet",
+				"keyword": "apps script",
+				"secondary": [
+					"apps script adalah",
+					"google apps script",
+					"belajar apps script"
+				],
+				"volume": 50000,
+				"kd": null
+			},
+			{
+				"topic": "TypeScript untuk pemula: pengertian, perbedaan dengan JavaScript, dan contohnya",
+				"keyword": "typescript",
+				"secondary": [
+					"belajar typescript",
+					"contoh typescript"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Tauri: membuat aplikasi desktop ringan dengan teknologi web",
+				"keyword": "tauri",
+				"secondary": [
+					"aplikasi desktop",
+					"tauri rust"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Database SQLite: pengertian, kelebihan, dan contoh pemakaiannya",
+				"keyword": "database sqlite",
+				"secondary": [
+					"sqlite",
+					"sqlite adalah"
+				],
+				"volume": 500,
+				"kd": null
+			}
+		]
 	},
 	"perbarui": {
 		"apa-itu-swiss-style-design": [

@@ -4,9 +4,9 @@ on:
   schedule:
     # Setiap Senin pukul 01:00 UTC (08:00 WIB), dua jam sebelum Auto Blog harian
     - cron: '0 1 * * 1'
-    # Tambahan dua kali sehari sampai kredit trial habis 17 Jan 2027; hapus dua baris ini sesudahnya
+    # Tambahan empat kali sehari sampai kredit trial habis 17 Jan 2027; hapus dua baris ini sesudahnya
     - cron: '0 13,19 31 12 *'
-    - cron: '0 13,19 1-17 1 *'
+    - cron: '0 7,10,13,19 1-17 1 *'
 
   # Tombol trigger manual; isi nomor/slug untuk memilih artikel sendiri, kosongkan untuk otomatis
   workflow_dispatch:
