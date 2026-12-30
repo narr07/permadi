@@ -94,10 +94,11 @@ const RETRYABLE = new Set([429, 500, 502, 503, 504])
 // Kredit trial Google Cloud ($300) hanya berlaku lewat Vertex AI (tidak lewat AI Studio) dan habis
 // 18 Januari 2027. Sampai tanggal itu Vertex jadi jalur utama; AI Studio cadangan dan jalur sesudahnya.
 // AI_PROVIDER=vertex|aistudio memaksa satu jalur.
-const VERTEX_CREDIT_UNTIL = process.env.VERTEX_CREDIT_UNTIL || '2027-01-18'
+// Berhenti sehari lebih awal supaya tidak ada panggilan yang jatuh setelah kredit hangus.
+export const VERTEX_CREDIT_UNTIL = process.env.VERTEX_CREDIT_UNTIL || '2027-01-17'
 // Rem darurat kredit trial: bila belanja Vertex bulan ini melewati batas, pindah ke AI Studio
 // (yang punya anggaran sendiri), supaya run yang macet berulang tidak menguras $300 sekaligus
-const VERTEX_MONTHLY_BUDGET_USD = Number(process.env.VERTEX_MONTHLY_BUDGET_USD || 40)
+const VERTEX_MONTHLY_BUDGET_USD = Number(process.env.VERTEX_MONTHLY_BUDGET_USD || 60)
 let vertexAccount
 
 function providerOrder(apiKey, ledger) {

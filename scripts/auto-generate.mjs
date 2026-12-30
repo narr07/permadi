@@ -22,7 +22,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadLibrary, searchLibrary } from './lib/book-library.mjs'
-import { createLedger, generate, parseJson } from './lib/gemini.mjs'
+import { createLedger, generate, parseJson, VERTEX_CREDIT_UNTIL } from './lib/gemini.mjs'
 import { loadServiceAccount } from './lib/google-auth.mjs'
 import { fetchRisingTerms } from './lib/google-trends.mjs'
 import { latexToText } from './lib/latex-to-text.mjs'
@@ -888,9 +888,13 @@ async function getTopicForCategory(category, customTopic, ai) {
  * Model termahal hanya dipakai di tahap yang menentukan mutu (draf & penyuntingan).
  * Belanja dicatat di data/ai-spend.json; bila mendekati anggaran bulanan, otomatis pindah ke profil hemat.
  */
-const AI_MONTHLY_BUDGET_USD = Number(process.env.AI_MONTHLY_BUDGET_USD || 12)
+// Kredit Developer Program yang menumpuk ($77 per 30 Des 2026) ditambah $10/bulan: cukup sekitar 9 bulan.
+// Turunkan ke 9 sebelum September 2027, dan samakan dengan batas belanja proyek di AI Studio.
+const AI_MONTHLY_BUDGET_USD = Number(process.env.AI_MONTHLY_BUDGET_USD || 18)
 // Perkiraan biaya satu artikel profil premium (teks + cover), dipakai untuk keputusan anggaran
-const PREMIUM_ARTICLE_USD = 0.9
+const PREMIUM_ARTICLE_USD = 1.05
+// Perkiraan biaya satu artikel profil hemat; bila sisa anggaran di bawah ini, generator tidak berjalan
+const ECONOMY_ARTICLE_USD = 0.55
 
 const MODEL_PROFILES = {
 	premium: {
@@ -909,14 +913,24 @@ const MODEL_PROFILES = {
 	},
 }
 
+/**
+ * Alasan run ini dilewati, atau null. Setelah kredit trial Vertex habis, jadwal otomatis hanya menerbitkan
+ * artikel Senin, Rabu, dan Jumat serta menyegarkan satu artikel lama tiap Senin; tombol manual tidak dibatasi jadwal.
+ * Anggaran bulanan berlaku untuk semua run.
+ */
+function skipReason({ spent, now, scheduled, refresh }) {
+	if (spent + ECONOMY_ARTICLE_USD > AI_MONTHLY_BUDGET_USD)
+		return `monthly budget reached ($${spent.toFixed(2)} of $${AI_MONTHLY_BUDGET_USD})`
+	if (!scheduled || now.toISOString().slice(0, 10) <= VERTEX_CREDIT_UNTIL)
+		return null
+	const day = now.getUTCDay()
+	const allowed = refresh ? day === 1 : [1, 3, 5].includes(day)
+	return allowed ? null : 'not a publishing day'
+}
+
 function chooseProfile(ledger) {
-	// Anggaran dibuka bertahap per hari supaya artikel premium tersebar sepanjang bulan,
-	// bukan habis di dua minggu pertama lalu sisanya economy semua
-	const now = new Date()
-	const daysInMonth = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 0)).getUTCDate()
-	const allowance = Math.max(PREMIUM_ARTICLE_USD, AI_MONTHLY_BUDGET_USD * now.getUTCDate() / daysInMonth)
-	const name = ledger.spent + PREMIUM_ARTICLE_USD <= Math.min(allowance, AI_MONTHLY_BUDGET_USD) ? 'premium' : 'economy'
-	console.log(`[Budget] ${ledger.month}: $${ledger.spent.toFixed(2)} of $${AI_MONTHLY_BUDGET_USD} spent (allowance today $${allowance.toFixed(2)}) → profile "${name}"`)
+	const name = ledger.spent + PREMIUM_ARTICLE_USD <= AI_MONTHLY_BUDGET_USD ? 'premium' : 'economy'
+	console.log(`[Budget] ${ledger.month}: $${ledger.spent.toFixed(2)} of $${AI_MONTHLY_BUDGET_USD} spent → profile "${name}"`)
 	return { name, models: MODEL_PROFILES[name] }
 }
 
@@ -1517,6 +1531,17 @@ async function main() {
 	if (!apiKey && !isDryRun) {
 		console.error('Error: GEMINI_API_KEY environment variable is required.')
 		process.exit(1)
+	}
+
+	const skip = apiKey && skipReason({
+		spent: createLedger(AI_SPEND_FILE).spent,
+		now: new Date(),
+		scheduled: process.env.GITHUB_EVENT_NAME === 'schedule',
+		refresh: Boolean(cliRefresh),
+	})
+	if (skip) {
+		console.log(`[Skip] No article this run: ${skip}.`)
+		return
 	}
 
 	const refreshRef = cliRefresh === 'auto' ? await pickRefreshCandidate() : cliRefresh
