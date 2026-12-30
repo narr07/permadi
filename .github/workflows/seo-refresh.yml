@@ -77,7 +77,7 @@ jobs:
             fi
             echo "Refresh failed; article left unchanged."
           elif [ -n "$(git status --porcelain content/id/blog content/en/blog)" ]; then
-            git add content/id/blog/ content/en/blog/ public/article/ data/ai-spend.json data/seo-refresh.json data/refresh-log.json
+            git add content/id/blog/ content/en/blog/ public/article/ data/ai-spend.json data/seo-refresh.json data/refresh-log.json data/keyword-targets.json
             git commit -m "content(blog): refresh article from Search Console data"
             git pull --rebase origin main
             git push origin main

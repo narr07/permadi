@@ -66,6 +66,8 @@ const AI_SPEND_FILE = path.join(DATA_DIR, 'ai-spend.json')
 const SEO_REFRESH_FILE = path.join(DATA_DIR, 'seo-refresh.json')
 // Tanggal terakhir tiap artikel ditulis/ditulis ulang, per nomor artikel
 const REFRESH_LOG_FILE = path.join(DATA_DIR, 'refresh-log.json')
+// Kata kunci sasaran pilihan dari Semrush/Ahrefs: "baru" per kategori, "perbarui" per slug ID
+const KEYWORD_TARGETS_FILE = path.join(DATA_DIR, 'keyword-targets.json')
 const REFRESH_COOLDOWN_DAYS = 30
 // Buku hasil OCR (lokal, tidak di-commit) dan salinan terenkripsinya untuk GitHub Actions
 const BOOKS_DIR = path.join(rootDir, 'books')
@@ -624,19 +626,46 @@ function insertIntoSection(body, h2Index, line) {
 	return body
 }
 
+/** Hapus sasaran yang sudah menjadi artikel supaya tidak dipilih dua kali. */
+function consumeKeywordTarget({ keyword, slug }) {
+	const targets = readJson(KEYWORD_TARGETS_FILE)
+	if (!targets.baru && !targets.perbarui)
+		return
+	for (const category of Object.keys(targets.baru || {}))
+		targets.baru[category] = targets.baru[category].filter(t => t.keyword !== keyword)
+	if (slug)
+		delete targets.perbarui?.[slug]
+	fs.writeFileSync(KEYWORD_TARGETS_FILE, `${JSON.stringify(targets, null, '\t')}\n`)
+}
+
 /**
  * --refresh auto: artikel dengan tayangan Search Console terbanyak di posisi 4–30 yang belum
  * ditulis ulang dalam REFRESH_COOLDOWN_DAYS hari. Mengembalikan nomor artikel atau null.
  */
 async function pickRefreshCandidate() {
+	const log = readJson(REFRESH_LOG_FILE)
+	const cutoff = Date.now() - REFRESH_COOLDOWN_DAYS * 864e5
+
+	// Sasaran Semrush/Ahrefs didahulukan: volumenya terukur, sedangkan Search Console masih tipis
+	for (const slug of Object.keys(readJson(KEYWORD_TARGETS_FILE).perbarui || {})) {
+		try {
+			const { number } = loadArticleForRefresh(slug)
+			if (!log[number] || new Date(log[number]).getTime() <= cutoff) {
+				console.log(`[Refresh] Picked #${number} (${slug}) from keyword-targets.json`)
+				return number
+			}
+		}
+		catch (err) {
+			console.warn(`[Refresh] ${err.message}`)
+		}
+	}
+
 	const account = loadServiceAccount()
 	if (!account) {
 		console.warn('[Refresh] GOOGLE_SERVICE_ACCOUNT_JSON missing; cannot read Search Console.')
 		return null
 	}
 	const { opportunities } = await fetchSearchOpportunities(account, { minImpressions: 2, minPosition: 4, maxPosition: 30, hostname: 'permadi.dev' })
-	const log = readJson(REFRESH_LOG_FILE)
-	const cutoff = Date.now() - REFRESH_COOLDOWN_DAYS * 864e5
 
 	const byPage = new Map()
 	for (const o of opportunities) {
@@ -811,6 +840,17 @@ async function getTopicForCategory(category, customTopic, ai) {
 			primaryKeyword: customTopic.trim(),
 			secondaryKeywords: [],
 			source: 'custom',
+		}
+	}
+
+	const target = readJson(KEYWORD_TARGETS_FILE).baru?.[category]?.[0]
+	if (target) {
+		return {
+			topic: target.topic,
+			primaryKeyword: target.keyword,
+			secondaryKeywords: target.secondary || [],
+			source: 'keyword-targets.json (Semrush/Ahrefs)',
+			stats: { searches: target.volume, competition: `KD ${target.kd}` },
 		}
 	}
 
@@ -1098,6 +1138,8 @@ function loadArticleForRefresh(ref) {
 	}
 	catch {}
 	queries.sort((a, b) => (b.impressions || 0) - (a.impressions || 0))
+	const targets = readJson(KEYWORD_TARGETS_FILE).perbarui?.[slugId] || []
+	queries.unshift(...targets)
 
 	return {
 		number,
@@ -1174,7 +1216,7 @@ async function generateArticle(apiKey, { category, topicData, ledger, profile, r
 	const linkListId = links.map(l => `- ${l.title}: ${l.url}`).join('\n')
 	const linkMapEn = links.filter(l => l.en).map(l => `- ${l.url} → ${l.en.url} (${l.en.title})`).join('\n')
 	const targetQueries = rewrite?.queries?.length
-		? `\nKueri Google yang sudah menampilkan artikel ini (posisi rata-rata dalam kurung), harus terjawab tuntas: ${rewrite.queries.map(q => `"${q.query}" (${q.position})`).join(', ')}`
+		? `\nKueri Google yang sudah menampilkan artikel ini (posisi rata-rata dalam kurung), harus terjawab tuntas: ${rewrite.queries.map(q => `"${q.query}" (${q.position ?? 'belum tampil'})`).join(', ')}`
 		: ''
 	const brief = `Topik acuan: "${topic}"
 Kategori: ${category} (${CATEGORY_GUIDELINES[category]})
@@ -1309,8 +1351,8 @@ Kembalikan JSON:
   "slug_image": "${category}-<2-4 kata topik>, huruf kecil, tanda hubung",
   "title_id": "50-58 karakter, memuat primary keyword dalam bentuk wajar, tanpa titik dua",
   "title_en": "50-58 characters, no colon",
-  "description_id": "70-105 karakter",
-  "description_en": "70-105 characters",
+  "description_id": "120-155 karakter",
+  "description_en": "120-155 characters",
   "tags_id": ["3-5 tag huruf kecil berupa istilah wajar, bukan frasa pencarian mentah"],
   "tags_en": ["3-5 lowercase tags"],
   "image_alt_id": "alt text 10-125 karakter yang menggambarkan ilustrasi cover",
@@ -1714,6 +1756,7 @@ ${sanitizedBodyEn}
 	const refreshLog = readJson(REFRESH_LOG_FILE)
 	refreshLog[info.nextNumber] = new Date().toISOString().slice(0, 10)
 	fs.writeFileSync(REFRESH_LOG_FILE, `${JSON.stringify(refreshLog, null, '\t')}\n`)
+	consumeKeywordTarget({ keyword: refreshTarget ? null : topicData.primaryKeyword, slug: refreshTarget?.slugId })
 
 	console.log(`\n[Complete] Article generation finished. Cost this run: $${ledger.runUsd.toFixed(3)} (month: $${ledger.spent.toFixed(2)} of $${AI_MONTHLY_BUDGET_USD})`)
 }
