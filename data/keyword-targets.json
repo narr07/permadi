@@ -66,17 +66,6 @@
 		],
 		"art": [
 			{
-				"topic": "Jenis font dan contohnya, serta kapan memakainya",
-				"keyword": "jenis font",
-				"secondary": [
-					"jenis font dan contohnya",
-					"jenis huruf",
-					"jenis font untuk logo"
-				],
-				"volume": 5000,
-				"kd": null
-			},
-			{
 				"topic": "Design system: pengertian, isi, dan cara memulainya di Figma",
 				"keyword": "design system",
 				"secondary": [
