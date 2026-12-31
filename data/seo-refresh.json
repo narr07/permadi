@@ -1217,12 +1217,32 @@
 	"https://permadi.dev/blog/designing-educational-posters": {
 		"queries": {
 			"educational posters design": {
-				"position": 24.7,
-				"impressions": 28,
-				"seen": "2026-12-26"
+				"position": 25.3,
+				"impressions": 38,
+				"seen": "2026-12-31"
+			},
+			"educational posters buying guide": {
+				"position": 8.9,
+				"impressions": 15,
+				"seen": "2026-12-31"
+			},
+			"how to make a good poster for school": {
+				"position": 10.3,
+				"impressions": 6,
+				"seen": "2026-12-31"
+			},
+			"educational poster design": {
+				"position": 28,
+				"impressions": 3,
+				"seen": "2026-12-31"
+			},
+			"what to look for in educational posters": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2026-12-31"
 			}
 		},
-		"updated": "2026-12-26"
+		"updated": "2026-12-31"
 	},
 	"https://permadi.dev/blog/modern-fullstack-guide-nuxt-js": {
 		"queries": {
