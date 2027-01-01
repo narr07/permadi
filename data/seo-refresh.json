@@ -1172,17 +1172,42 @@
 				"seen": "2026-11-24"
 			},
 			"discovery learning vs inquiry based learning": {
-				"position": 29.8,
-				"impressions": 4,
-				"seen": "2026-11-30"
+				"position": 29.3,
+				"impressions": 6,
+				"seen": "2027-01-01"
 			},
 			"steps in discovery learning": {
-				"position": 25,
-				"impressions": 4,
-				"seen": "2026-11-30"
+				"position": 22.3,
+				"impressions": 8,
+				"seen": "2027-01-01"
+			},
+			"inquiry vs discovery learning": {
+				"position": 6.2,
+				"impressions": 9,
+				"seen": "2027-01-01"
+			},
+			"discovery inquiry learning": {
+				"position": 20.4,
+				"impressions": 5,
+				"seen": "2027-01-01"
+			},
+			"levels of discovery": {
+				"position": 21.6,
+				"impressions": 5,
+				"seen": "2027-01-01"
+			},
+			"discovery learning": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2027-01-01"
+			},
+			"discovery method": {
+				"position": 11,
+				"impressions": 2,
+				"seen": "2027-01-01"
 			}
 		},
-		"updated": "2026-11-30"
+		"updated": "2027-01-01"
 	},
 	"https://permadi.dev/id/blog/sintaks-problem-based-learning": {
 		"queries": {
