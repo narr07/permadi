@@ -88,16 +88,6 @@
 		],
 		"tech": [
 			{
-				"topic": "TypeScript untuk pemula: pengertian, perbedaan dengan JavaScript, dan contohnya",
-				"keyword": "typescript",
-				"secondary": [
-					"belajar typescript",
-					"contoh typescript"
-				],
-				"volume": 5000,
-				"kd": null
-			},
-			{
 				"topic": "Tauri: membuat aplikasi desktop ringan dengan teknologi web",
 				"keyword": "tauri",
 				"secondary": [
