@@ -1,16 +1,130 @@
 {
-	"sumber": "Edu: Semrush & Ahrefs, ditambah topik dari dokumen Rujukan Kemendikdasmen (kd kosong = belum diukur). Art dan tech: Google Keyword Planner 30 Des 2026 (volume = rentang bawah kelompok, kd belum diukur). volume = pencarian per bulan di Indonesia, kd = tingkat persaingan 0-100. Butir dihapus otomatis setelah dipakai.",
+	"sumber": "Edu: Google Keyword Planner 2 Jan 2027 (50/500/5000/50000 = kelompok 10-100, 100-1 rb, 1-10 rb, 10-100 rb), kd dari Semrush & Ahrefs bila ada; urutan mengikuti kebutuhan guru di awal semester 2. Art dan tech: Google Keyword Planner 30 Des 2026. volume = pencarian per bulan di Indonesia, kd = tingkat persaingan 0-100 (kosong = belum diukur). Butir dihapus otomatis setelah dipakai. Sebagian secondary dari saran pencarian Google, YouTube, dan DuckDuckGo 2 Jan 2027.",
 	"baru": {
 		"edu": [
 			{
-				"topic": "Kokurikuler: pengertian, bentuk kegiatan, dan contoh perencanaannya di SD",
-				"keyword": "kokurikuler",
+				"topic": "Prota dan promes SD: cara menghitung minggu efektif dan membuatnya langkah demi langkah",
+				"keyword": "prota promes",
 				"secondary": [
-					"kokurikuler adalah",
-					"contoh kegiatan kokurikuler",
-					"panduan kokurikuler"
+					"cara membuat prota dan promes",
+					"cara mengisi promes",
+					"contoh prota dan promes sd",
+					"prota promes adalah",
+					"apa itu prota dan promes",
+					"contoh prota promes kurikulum merdeka",
+					"prota promes kelas 1 deep learning kurikulum merdeka"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "KKTP: pengertian, bedanya dengan KKM, dan cara menentukannya di SD",
+				"keyword": "kktp",
+				"secondary": [
+					"kktp adalah",
+					"perbedaan kkm dan kktp",
+					"format kktp",
+					"kktp kurikulum merdeka",
+					"cara menentukan kktp",
+					"cara menghitung kktp",
+					"cara mengisi kktp dengan interval nilai"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Jurnal mengajar guru SD: isi kolom, cara mengisi, dan contoh catatan yang berguna",
+				"keyword": "jurnal mengajar guru",
+				"secondary": [
+					"contoh jurnal mengajar guru sd",
+					"contoh jurnal mengajar guru",
+					"jurnal mengajar harian",
+					"cara mengisi jurnal mengajar guru",
+					"format jurnal mengajar guru",
+					"contoh jurnal mengajar harian guru"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Pembelajaran mendalam: pengertian, prinsip, dan kerangkanya",
+				"keyword": "pembelajaran mendalam",
+				"secondary": [
+					"prinsip pembelajaran mendalam",
+					"kerangka pembelajaran mendalam",
+					"pembelajaran mendalam adalah",
+					"contoh pembelajaran mendalam",
+					"pembelajaran mendalam sd",
+					"cara menyusun rpp pembelajaran mendalam"
 				],
 				"volume": 50000,
+				"kd": 25
+			},
+			{
+				"topic": "Delapan dimensi profil lulusan dan contoh penerapannya di kelas SD",
+				"keyword": "dimensi profil lulusan",
+				"secondary": [
+					"8 dimensi profil lulusan",
+					"dimensi profil lulusan pembelajaran mendalam",
+					"dimensi profil lulusan ada berapa",
+					"cara menentukan dimensi profil lulusan",
+					"cara mengisi dimensi profil lulusan di erapor"
+				],
+				"volume": 50000,
+				"kd": 30
+			},
+			{
+				"topic": "Kokurikuler SD: pengertian, bentuk kegiatan, dan contoh perencanaannya",
+				"keyword": "kokurikuler sd",
+				"secondary": [
+					"kokurikuler",
+					"kokurikuler adalah",
+					"contoh kegiatan kokurikuler",
+					"contoh kokurikuler sd",
+					"kokurikuler sd semester 2",
+					"cara mengisi raport kokurikuler sd"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Administrasi guru kelas SD: mana yang wajib, mana yang pelengkap, dan urutan mengerjakannya",
+				"keyword": "administrasi guru kelas sd",
+				"secondary": [
+					"administrasi kelas sd",
+					"administrasi guru kelas sd kurikulum merdeka",
+					"administrasi yang harus dimiliki guru kelas sd",
+					"administrasi guru kelas sd apa saja",
+					"buku administrasi guru kelas sd",
+					"administrasi guru kelas sd untuk akreditasi"
+				],
+				"volume": 500,
+				"kd": null
+			},
+			{
+				"topic": "Tes Kemampuan Akademik (TKA) SD: tujuan, mata pelajaran, dan cara guru menyiapkan murid",
+				"keyword": "tes kemampuan akademik sd",
+				"secondary": [
+					"tka sd",
+					"persiapan tka sd",
+					"tes kemampuan akademik sd 2027",
+					"tes kemampuan akademik sd untuk apa",
+					"tes kemampuan akademik sd kelas 6"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Rapor SD: cara mengolah nilai dan menulis deskripsi capaian yang jelas bagi orang tua",
+				"keyword": "rapor kurikulum merdeka sd",
+				"secondary": [
+					"rapor kurikulum merdeka",
+					"contoh rapor kurikulum merdeka",
+					"rapor merdeka",
+					"urutan rapor kurikulum merdeka sd",
+					"format rapor sd kurikulum merdeka"
+				],
+				"volume": 500,
 				"kd": null
 			},
 			{
@@ -18,7 +132,49 @@
 				"keyword": "koding dan kecerdasan artifisial",
 				"secondary": [
 					"mata pelajaran koding dan kecerdasan artifisial",
-					"koding untuk sd"
+					"koding untuk sd",
+					"koding dan kecerdasan artifisial sd",
+					"contoh pembelajaran koding dan kecerdasan artifisial",
+					"koding dan kecerdasan artifisial kelas 5"
+				],
+				"volume": 5000,
+				"kd": null
+			},
+			{
+				"topic": "Contoh asesmen awal pembelajaran SD untuk literasi dan numerasi, serta cara memakai hasilnya",
+				"keyword": "contoh asesmen awal pembelajaran",
+				"secondary": [
+					"asesmen awal pembelajaran",
+					"contoh asesmen awal",
+					"asesmen awal literasi",
+					"contoh asesmen awal pembelajaran sd",
+					"contoh asesmen awal pembelajaran sd kelas 1",
+					"tujuan asesmen awal pembelajaran"
+				],
+				"volume": 500,
+				"kd": null
+			},
+			{
+				"topic": "Disiplin positif di kelas SD: langkah membuat kesepakatan kelas dan menangani pelanggaran",
+				"keyword": "disiplin positif",
+				"secondary": [
+					"contoh disiplin positif",
+					"kesepakatan kelas",
+					"apa itu disiplin positif",
+					"contoh penerapan disiplin positif di kelas"
+				],
+				"volume": 500,
+				"kd": null
+			},
+			{
+				"topic": "Alur tujuan pembelajaran (ATP): cara menurunkannya dari capaian pembelajaran dengan contoh SD",
+				"keyword": "alur tujuan pembelajaran",
+				"secondary": [
+					"contoh atp",
+					"atp kurikulum merdeka",
+					"contoh alur tujuan pembelajaran kurikulum merdeka",
+					"cara menyusun alur tujuan pembelajaran",
+					"contoh alur tujuan pembelajaran sd"
 				],
 				"volume": 5000,
 				"kd": null
@@ -28,9 +184,10 @@
 				"keyword": "program pendidikan individual",
 				"secondary": [
 					"ppi adalah",
-					"contoh program pendidikan individual"
+					"contoh program pendidikan individual",
+					"contoh program pembelajaran individual"
 				],
-				"volume": null,
+				"volume": 50,
 				"kd": null
 			},
 			{
@@ -38,30 +195,12 @@
 				"keyword": "modul ajar ipas kelas 4",
 				"secondary": [
 					"contoh modul ajar ipas",
-					"modul ajar ipas fase b"
+					"modul ajar ipas fase b",
+					"modul ajar ipas kelas 4 semester 2",
+					"modul ajar ipas kelas 4 deep learning"
 				],
 				"volume": 500,
 				"kd": null
-			},
-			{
-				"topic": "Pembelajaran mendalam: pengertian, prinsip, dan kerangkanya",
-				"keyword": "pembelajaran mendalam",
-				"secondary": [
-					"prinsip pembelajaran mendalam",
-					"kerangka pembelajaran mendalam",
-					"pembelajaran mendalam adalah"
-				],
-				"volume": 27100,
-				"kd": 25
-			},
-			{
-				"topic": "Delapan dimensi profil lulusan dalam pembelajaran mendalam dan contoh penerapannya",
-				"keyword": "dimensi profil lulusan pembelajaran mendalam",
-				"secondary": [
-					"8 dimensi profil lulusan"
-				],
-				"volume": 2900,
-				"kd": 30
 			}
 		],
 		"art": [

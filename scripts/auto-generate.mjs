@@ -94,6 +94,12 @@ const cliAngle = angleArgIdx !== -1 ? args[angleArgIdx + 1] : process.env.REFRES
 // Kata kunci jangkar pilar situs untuk pencarian tren terarah di Google
 const CATEGORY_ANCHORS = {
 	edu: [
+		'administrasi guru kelas sd',
+		'prota promes sd',
+		'jurnal mengajar guru',
+		'kktp sd',
+		'kokurikuler sd',
+		'pembelajaran mendalam sd',
 		'model pembelajaran inovatif',
 		'kurikulum merdeka sd',
 		'teori belajar pedagogi',
@@ -164,7 +170,9 @@ const BLACKLIST_WORDS = [
 	'polisi',
 	'terbaru 2024',
 	'login',
-	'daftar',
+	'cara daftar',
+	'daftar akun',
+	'pendaftaran',
 	'lowongan',
 	'jadwal libur',
 	'kartu prakerja',
@@ -175,7 +183,6 @@ const BLACKLIST_WORDS = [
 	'soal',
 	'kunci jawaban',
 	'unduh',
-	'rpp 1 lembar',
 	'loker',
 	'jobdesk',
 	'percetakan',
@@ -193,6 +200,9 @@ const BLACKLIST_WORDS = [
 ]
 
 // Fallback seed topics terverifikasi sesuai pilar permadi.dev
+// Jenjang di luar SD bukan pembaca situs ini
+const NON_SD = /\b(?:paud|tk|smp|sma|smk|mts|kelas (?:[789x]|1[0-2]))\b/
+
 const TOPIC_SEEDS = {
 	edu: [
 		'Penerapan Model Pembelajaran Berdiferensiasi di Kelas Sekolah Dasar',
@@ -212,7 +222,7 @@ const TOPIC_SEEDS = {
 		'Strategi Cooperative Learning Tipe Jigsaw dan STAD untuk Kerjasama Tim Siswa',
 		'Pembelajaran Berbasis STEAM Menggunakan Bahan Terbuka Loose Parts di Sekolah',
 		'Manajemen Kelas Positif Disiplin Positif Restitusi untuk Mengatasi Konflik Murid',
-		'Integrasi Profil Pelajar Pancasila P5 dalam Proyek Pembelajaran Kontekstual',
+		'Cara Menyusun Kegiatan Kokurikuler SD dari Perencanaan sampai Laporan',
 		'Teknik Ice Breaking Edukatif Berbasis Gerak dan Lagu untuk Mengembalikan Fokus Siswa',
 		'Penyusunan Modul Ajar Kurikulum Merdeka yang Efektif dan Berpusat pada Murid',
 	],
@@ -264,7 +274,7 @@ const TOPIC_SEEDS = {
 
 // Batasan isi per pilar, dipakai pemilih topik dan penulis artikel
 const CATEGORY_GUIDELINES = {
-	edu: 'Pilar Edukasi & Pedagogi: Kurikulum Merdeka (Deep Learning, Capaian Pembelajaran CP/TP, Modul Ajar, P5), model pembelajaran inovatif (PBL, PjBL, Discovery, Inquiry, Accelerated Learning, Flipped Classroom), teori belajar (Konstruktivisme, Kognitif, Vygotsky, Taksonomi Bloom), asesmen autentik (diagnostik, formatif, sumatif), pembelajaran berdiferensiasi (konten, proses, produk), manajemen kelas, dan media ajar interaktif. DILARANG membahas gosip dinas/sekolah, berita politik/gaji/tunjangan, atau lowongan kerja.',
+	edu: 'Pilar Edukasi & Pedagogi untuk guru SD. UTAMAKAN administrasi guru kelas (prota, promes, ATP, KKTP, RPP/modul ajar, jurnal mengajar, buku nilai, rapor, administrasi kokurikuler) dan kurikulum SD yang berlaku (pembelajaran mendalam, dimensi profil lulusan, kokurikuler, koding dan kecerdasan artifisial), dengan contoh terisi yang bisa langsung ditiru dan rujukan aturan resmi Kemendikdasmen. Boleh juga model pembelajaran inovatif (PBL, PjBL, Discovery, Inquiry, Accelerated Learning, Flipped Classroom), teori belajar (Konstruktivisme, Kognitif, Vygotsky, Taksonomi Bloom), asesmen autentik (diagnostik, formatif, sumatif), pembelajaran berdiferensiasi (konten, proses, produk), manajemen kelas, dan media ajar interaktif. DILARANG membahas gosip dinas/sekolah, berita politik/gaji/tunjangan, atau lowongan kerja.',
 	art: 'Pilar Desain & Seni: Teori warna (HSL, palet harmonik, kontras, psikologi warna), teori desain (Gestalt, Golden Ratio 1.618, hierarki visual, whitespace, keterbacaan), design trends terkini (Bento Grid, Swiss Style, Neo-brutalism, minimalis), tipografi web & font pairing, sistem grid modular, aksesibilitas WCAG, serta UI/UX design. DILARANG membahas karya seni abstrak non-aplikatif, gosip desainer, atau clickbait.',
 	tech: 'Pilar Teknologi & Rekayasa Perangkat Lunak: Nuxt/Vue, Flutter & Dart, Python automation/scripting, Rust & Tauri (aplikasi desktop modern), Cloudflare Workers, Edge Computing, Core Web Vitals, atau TypeScript. DILARANG membahas berita kripto, gosip gadget konsumsi, atau berita clickbait.',
 }
@@ -315,10 +325,9 @@ function getNextArticleInfo(targetCategory) {
 
 	let category = targetCategory
 	if (!category || category === 'auto' || !CATEGORIES.includes(category)) {
-		// Rotate: edu -> art -> tech -> edu
-		const lastIndex = CATEGORIES.indexOf(lastCategory)
-		const nextIndex = (lastIndex + 1) % CATEGORIES.length
-		category = CATEGORIES[nextIndex]
+		// Delapan dari sepuluh artikel untuk edu: pembaca yang benar-benar mengeklik adalah guru SD, sedangkan
+		// tech bersaing dengan dokumentasi resmi (Search Console, Jan 2027). Kelipatan 5 art, kelipatan 10 tech.
+		category = nextNumber % 5 ? 'edu' : nextNumber % 10 ? 'art' : 'tech'
 	}
 
 	return { nextNumber, category, lastCategory }
@@ -420,6 +429,14 @@ function getKeywordOpportunityScore(item) {
 		score += 10
 	}
 
+	// Istilah yang pencariannya anjlok setahun terakhir (mis. "contoh modul ajar sd" -90%) kalah dari yang stabil
+	if (item.yearChange <= -50)
+		score -= 40
+
+	// Pekerjaan harian guru kelas SD, pembaca utama situs
+	if (/\b(?:sd|administrasi|prota|promes|atp|kktp|rpp|modul ajar|jurnal|rapor|kokurikuler)\b/.test(item.keyword))
+		score += 20
+
 	// Panjang 3-5 kata ideal untuk long-tail dengan intent jelas
 	const words = item.keyword.split(' ').length
 	if (words >= 3 && words <= 5) {
@@ -477,6 +494,7 @@ function loadGkpKeywordsForCategory(category) {
 		const searchCol = headers.findIndex(h => h.includes('avg. monthly searches'))
 		const compCol = headers.findIndex(h => h === 'competition' || h.startsWith('competition'))
 		const compValCol = headers.findIndex(h => h.includes('competition (indexed value)'))
+		const yearCol = headers.findIndex(h => h === 'perubahan tahun ke tahun' || h === 'yoy change')
 
 		for (let i = headerIdx + 1; i < lines.length; i++) {
 			const line = lines[i].trim()
@@ -510,6 +528,9 @@ function loadGkpKeywordsForCategory(category) {
 			if (BLACKLIST_WORDS.some(bw => kw.includes(bw)))
 				continue
 
+			if (NON_SD.test(kw))
+				continue
+
 			// Lewati jika sudah pernah dibahas di artikel sebelumnya
 			if (isTopicCovered(kw, existingTopics))
 				continue
@@ -528,6 +549,7 @@ function loadGkpKeywordsForCategory(category) {
 				searches,
 				competition: comp,
 				competitionValue: Number.isNaN(compVal) ? 999 : compVal,
+				yearChange: Number.parseInt(cols[yearCol], 10) || 0,
 				file,
 			})
 		}
@@ -539,25 +561,25 @@ function loadGkpKeywordsForCategory(category) {
 }
 
 /**
- * 5. Cari Variasi Long-Tail & Tren Pertanyaan Riil via Google Suggest
+ * 5. Variasi long-tail dari saran pencarian Google, YouTube, dan DuckDuckGo (gratis, tanpa kunci).
+ * Kueri yang muncul di lebih banyak sumber didahulukan; sumber yang gagal dilewati.
  */
-async function getGoogleSuggestVariations(anchorKeyword) {
-	try {
-		const url = `https://suggestqueries.google.com/complete/search?client=chrome&hl=id&gl=ID&q=${encodeURIComponent(anchorKeyword)}`
+async function getSuggestVariations(anchorKeyword) {
+	const q = encodeURIComponent(anchorKeyword)
+	const results = await Promise.allSettled([
+		`https://suggestqueries.google.com/complete/search?client=chrome&hl=id&gl=ID&q=${q}`,
+		`https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=id&gl=ID&q=${q}`,
+		`https://duckduckgo.com/ac/?type=list&kl=id-id&q=${q}`,
+	].map(async (url) => {
 		const response = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(5000) })
-		if (response.ok) {
-			const data = await response.json()
-			const queries = data?.[1] || []
-			return queries.filter((q) => {
-				const lower = q.toLowerCase()
-				return !BLACKLIST_WORDS.some(bw => lower.includes(bw)) && lower !== anchorKeyword.toLowerCase()
-			})
-		}
-	}
-	catch {
-		// ignore
-	}
-	return []
+		return response.ok ? (await response.json())?.[1] || [] : []
+	}))
+	const counts = new Map()
+	for (const query of results.flatMap(r => r.value || []).map(x => x.toLowerCase()))
+		counts.set(query, (counts.get(query) || 0) + 1)
+	return [...counts.keys()]
+		.filter(x => x !== anchorKeyword.toLowerCase() && !BLACKLIST_WORDS.some(bw => x.includes(bw)) && !NON_SD.test(x))
+		.sort((x, y) => counts.get(y) - counts.get(x))
 }
 
 /**
@@ -569,7 +591,7 @@ async function fetchTargetedTrends(category) {
 
 	try {
 		console.log(`[Trends] Querying Google Suggest trends for anchor: "${randomAnchor}"...`)
-		const suggestions = await getGoogleSuggestVariations(randomAnchor)
+		const suggestions = await getSuggestVariations(randomAnchor)
 		const existingTopics = getExistingArticleTopics()
 		const validQueries = suggestions.filter(q => q.split(' ').length >= 3 && !isTopicCovered(q, existingTopics))
 
@@ -579,7 +601,7 @@ async function fetchTargetedTrends(category) {
 				topic: selectedQuery,
 				primaryKeyword: randomAnchor,
 				secondaryKeywords: validQueries.slice(0, 3),
-				source: `google-suggest (${randomAnchor})`,
+				source: `suggest (${randomAnchor})`,
 			}
 		}
 	}
@@ -678,14 +700,17 @@ async function pickRefreshCandidate() {
 		byPage.set(slug, entry)
 	}
 
-	for (const candidate of [...byPage.values()].sort((a, b) => b.impressions - a.impressions)) {
-		let target
+	const candidates = [...byPage.values()].flatMap((candidate) => {
 		try {
-			target = loadArticleForRefresh(candidate.slug)
+			return [{ ...candidate, target: loadArticleForRefresh(candidate.slug) }]
 		}
 		catch {
-			continue
+			return []
 		}
+	})
+	// Artikel edu dulu: tayangan tech banyak berasal dari kueri buatan mesin yang tidak pernah mengeklik
+	const isEdu = c => Number(c.target.category === 'edu')
+	for (const { target, ...candidate } of candidates.sort((a, b) => isEdu(b) - isEdu(a) || b.impressions - a.impressions)) {
 		const last = log[target.number]
 		if (last && new Date(last).getTime() > cutoff) {
 			console.log(`[Refresh] Skip #${target.number}: refreshed on ${last}`)
@@ -887,7 +912,7 @@ async function getTopicForCategory(category, customTopic, ai) {
 		console.log(`[GKP] Selected seed keyword: "${chosen.keyword}" (Vol: ${chosen.searches}/mo, Comp: ${chosen.competition}, File: ${chosen.file})`)
 
 		// 2. Sandingkan dengan Google Suggest untuk menangkap intent long-tail aktif
-		const suggestions = await getGoogleSuggestVariations(chosen.keyword)
+		const suggestions = await getSuggestVariations(chosen.keyword)
 		let finalTopic = chosen.topic || chosen.keyword
 
 		if (!chosen.topic && suggestions.length > 0) {
@@ -901,7 +926,7 @@ async function getTopicForCategory(category, customTopic, ai) {
 			topic: finalTopic,
 			primaryKeyword: chosen.keyword,
 			secondaryKeywords: suggestions.slice(0, 4),
-			source: `gkp-csv (${chosen.file}) + google-suggest`,
+			source: `gkp-csv (${chosen.file}) + suggest`,
 			stats: { searches: chosen.searches, competition: chosen.competition },
 		}
 	}
@@ -1102,6 +1127,21 @@ function getInternalLinkCatalog() {
 	return [...id.entries()].map(([num, a]) => ({ title: a.title, url: a.url, en: en.get(num) }))
 }
 
+/** Halaman guru.permadi.dev (contoh terisi + format kosong) untuk ditautkan dari artikel edu; gagal ambil = tanpa tautan. */
+async function getGuruLinks() {
+	try {
+		const response = await fetch('https://guru.permadi.dev/llms.txt', { signal: AbortSignal.timeout(15000) })
+		if (!response.ok)
+			throw new Error(`HTTP ${response.status}`)
+		return [...(await response.text()).matchAll(/^- \[([^\]]+)\]\((https:\/\/guru\.permadi\.dev)\/raw(\/[^)]+)\.md\)/gm)]
+			.map(([, title, host, page]) => `- ${title}: ${host}${page}/`)
+	}
+	catch (err) {
+		console.warn(`[Guru] Links unavailable: ${err.message}`)
+		return []
+	}
+}
+
 /**
  * Artikel yang sudah terbit untuk ditulis ulang (--refresh <nomor|slug>): pasangan file ID & EN
  * bernomor sama, isi lama, dan kueri Search Console yang diincar (dari data/seo-refresh.json).
@@ -1215,6 +1255,7 @@ async function generateArticle(apiKey, { category, topicData, ledger, profile, r
 	// Saat menulis ulang, artikel itu sendiri tidak ikut ditawarkan sebagai tautan internal
 	const links = getInternalLinkCatalog().filter(l => !rewrite || l.url !== `/id/blog/${rewrite.slugId}`)
 	const linkListId = links.map(l => `- ${l.title}: ${l.url}`).join('\n')
+	const guruLinks = category === 'edu' ? await getGuruLinks() : []
 	const linkMapEn = links.filter(l => l.en).map(l => `- ${l.url} → ${l.en.url} (${l.en.title})`).join('\n')
 	const targetQueries = rewrite?.queries?.length
 		? `\nKueri Google yang sudah menampilkan artikel ini (posisi rata-rata dalam kurung), harus terjawab tuntas: ${rewrite.queries.map(q => `"${q.query}" (${q.position ?? 'belum tampil'})`).join(', ')}`
@@ -1260,7 +1301,7 @@ ${research.text}
 ${rewrite ? `\nARTIKEL LAMA (pertahankan informasi yang benar dan berguna, buang yang lemah atau keliru, perbaiki struktur dan gaya, isi celah yang ditemukan riset, dan jawab kueri target di paragraf awal serta subjudul):\n${rewrite.body}\n` : ''}
 ARTIKEL LAIN DI SITUS (tautkan 2–3 yang benar-benar relevan dengan format [teks jangkar](url), di tempat yang wajar):
 ${linkListId}
-${bookRefs ? '\nBila catatan riset memuat bagian dari buku, sebut judul dan penulisnya secara wajar di dalam kalimat (misalnya "Jon Yablonski dalam Laws of UX menjelaskan ..."). Tulis dengan kata-kata sendiri; kutipan langsung paling banyak satu kalimat pendek per buku.\n' : ''}
+${guruLinks.length ? `\nPORTAL DOKUMEN GURU milik penulis (tautkan 1 atau 2 halaman yang paling relevan, di bagian contoh atau format; jangan mengulang isinya, artikel ini menjelaskan cara dan alasannya):\n${guruLinks.join('\n')}\n` : ''}${bookRefs ? '\nBila catatan riset memuat bagian dari buku, sebut judul dan penulisnya secara wajar di dalam kalimat (misalnya "Jon Yablonski dalam Laws of UX menjelaskan ..."). Tulis dengan kata-kata sendiri; kutipan langsung paling banyak satu kalimat pendek per buku.\n' : ''}
 Tulis body artikel lengkap dalam Bahasa Indonesia. Keluarkan HANYA markdown body artikel, tanpa pengantar atau penutup dari Anda.`,
 	})
 
