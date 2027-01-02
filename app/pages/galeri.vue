@@ -211,6 +211,8 @@ useSeoMeta({
 	themeColor: '#14b898',
 	ogTitle: () => page.value?.title,
 	ogDescription: () => page.value?.description,
+	// Galeri tidak di-prerender, sedangkan gambar OG hanya dibuat saat prerender: pakai karya pertama
+	ogImage: () => allItems.value[0]?.secure_url.replace('/upload/', '/upload/c_fill,g_auto,w_1200,h_630,q_auto,f_jpg/'),
 	ogImageAlt: () => page.value?.title,
 	ogType: 'website',
 	ogUrl: () => canonicalUrl.value,
@@ -222,12 +224,6 @@ useSeoMeta({
 	twitterTitle: () => page.value?.title,
 	twitterDescription: () => page.value?.description,
 	robots: 'index, follow, max-image-preview:large',
-})
-
-defineOgImage('Bento', {
-	title: page.value?.title || (locale.value === 'id' ? 'Galeri Visual' : 'Visual Gallery'),
-	description: page.value?.description || (locale.value === 'id' ? 'Dokumentasi Visual & Fotografi' : 'Visual Documentation & Photography'),
-	category: locale.value === 'id' ? 'Galeri Visual & Dokumentasi' : 'Visual Gallery & Documentation',
 })
 
 useSchemaOrg([

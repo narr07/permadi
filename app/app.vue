@@ -33,6 +33,9 @@ if (!import.meta.dev) {
 
 useSeoMeta({
 	titleTemplate: (titleChunk) => {
+		// Judul panjang tanpa akhiran merek: Google memotongnya di sekitar 60 karakter
+		if (titleChunk && titleChunk.length > 50)
+			return titleChunk
 		return titleChunk ? `${titleChunk} | Permadi` : (locale.value === 'id' ? 'Dinar Permadi Yusup | Guru SD, Developer & Desainer' : 'Dinar Permadi Yusup | Teacher, Developer & Designer')
 	},
 	ogSiteName: 'Permadi',

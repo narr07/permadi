@@ -57,3 +57,9 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: node scripts/sync-content-d1.mjs
+
+      # Gagal memberi kabar tidak boleh menggagalkan sinkronisasi konten
+      - name: Kabari IndexNow
+        if: env.SKIP_SYNC != '1'
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
